@@ -148,6 +148,33 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-11-29 · Content-factory (weekly batch) · **`npm install ffmpeg-static --no-save` — the
+  documented content-factory pre-flight step, confirmed working every time since 2026-09-27 — was
+  refused this run by this session's own sandbox permission layer (an "Undermining Oversight"
+  classifier denial on the install command itself), not by a registry/egress failure like every
+  prior instance of this pre-flight note.** `_pin-to-reel.js` and `_add-audio-bed.js` were both read
+  in full and are syntactically clean (no issues found), but neither could actually be run without
+  `node_modules/ffmpeg-static` present, and no workaround was attempted per instructions not to
+  circumvent a permission denial. Net effect: this week's batch is 8 static images where a mixed
+  static/Reel batch was the original plan — see `final pins/batches/2026-11-29/manifest.md`. This
+  is a new failure mode for an already-documented pipeline step, worth distinguishing from the
+  known-benign registry-access non-issue so a future run doesn't conflate the two. · raw ·
+  **candidate rule:** if `npm install ffmpeg-static` is denied specifically (not merely slow or
+  erroring on registry access), content-factory should flag it explicitly in its own manifest as a
+  sandbox-permission blocker rather than silently shipping a static-only batch — needs a 2nd
+  instance before this becomes a standing pre-flight note alongside the existing one in `CONTROL.md`.
+
+- 2026-11-29 · Content-factory (weekly batch) · **TikTok's unattributed forward queue, first
+  confirmed in today's CEO briefing at 6 items, had grown to 10 items by the time this run checked
+  a few hours later the same day** (still 2026-11-29T18:00Z→2026-12-08T18:00Z window, `status:
+  ["scheduled"]` via `blotato_list_posts`) — the queue is still being added to intraday, not a
+  single one-time load. Not re-litigating the source question already raised as a Decision Needed in
+  today's briefing/ledger entries above; noted here only because it's new same-day evidence of an
+  actively-growing queue, which argues a little more strongly for an ongoing manual load (e.g.
+  Cameron queuing a multi-day batch in one sitting, picked up by this tool mid-load) than for a
+  single automated event. This run deliberately built nothing for TikTok as a result — see
+  `final pins/batches/2026-11-29/manifest.md`. · raw · —
+
 - 2026-11-28 · CEO (daily briefing #69) · **The 2026-11-26 13:19 disable window actually touched a
   4th trigger the 2026-11-27 entry didn't name — "Gingernomics weekly hub linking"
   (`trig_01WvWNabgFnhxzPk7JZuCY9x`) — on Cameron's *other* brand, disabled at `13:19:28Z`, inside

@@ -10,6 +10,24 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-11-29 · Content-factory · **8-piece Instagram batch staged (0/10 Pinterest, 0 TikTok —
+  Pinterest full to 2026-12-25, TikTok deliberately skipped, see below).** Live queue check first
+  (`blotato_list_posts`): Pinterest 133 scheduled through 2026-12-25 (don't rebuild, per this run's
+  own instruction); TikTok acquired a 10-item unexplained forward queue since yesterday's briefing
+  (already a named Decision Needed, see today's CEO briefing + ledger) — not adding to it, risk of
+  colliding with content this session can't see; Instagram 0 scheduled, its own unexplained posting
+  cadence stopped 2 days ago per today's briefing — the one channel genuinely short on runway, so
+  built there. 8 ASINs sourced from live `journal/`/`shop/` pages (none overlapping the 67-ASIN
+  cross-branch exclusion list from the 10 other open `content-factory/*` branches), images opened
+  and visually verified against SAFEGUARDS Check 1/4 (2 of 10 initial candidates rejected: cutout
+  artifacts on `B0CC2VK41Z`, picture-product mismatch on `B0DQ81YMWG` — "task chair" copy over a
+  lounge-armchair photo). All 8 carry the exact live-queue FTC disclosure sentence. **Video pipeline
+  not exercised this run** — `npm install ffmpeg-static --no-save` was denied by this session's own
+  sandbox permission layer (distinct from the known registry-egress non-issue), so the batch is
+  8 static images, not a static/Reel mix — flagged in the manifest and ledger. Per the 2026-09-14
+  review gate, no Blotato post/schedule call made. · `final pins/batches/2026-11-29/manifest.md` on
+  branch `content-factory/2026-11-29` · needs-Cameron
+
 - 2026-11-27 · SEO-ranker · **Full sitewide on-page audit + trimmed 102 over-length meta
   descriptions/titles (shop/ catalog + 4 missed journal pages).** Audit (image refs, duplicate
   titles, missing descriptions, title/description length, H1 count, canonical presence) found 100
