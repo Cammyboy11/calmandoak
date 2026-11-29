@@ -163,6 +163,34 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
   disabled — consistent with the 2026-11-27 finding). · confirmed (new corroborating evidence for
   the 2026-11-27 raw entry below, same underlying event) · —
 
+- 2026-11-29 · CEO (daily briefing #70) · **The 2026-11-28 "Instagram pipeline might have stopped"
+  question is now confirmed: zero Instagram activity for a 2nd consecutive day (2026-11-28,
+  2026-11-29), after 8 consecutive days (2026-11-20→27) of a fixed ~00:30/12:00/17:30 UTC cadence
+  with no matching trigger ever found.** Confirmed via `blotato_list_posts` for Instagram,
+  `status:["scheduled"]`, 2026-11-29→2026-12-15 — zero items; unfiltered 2026-11-20→29 — last post
+  still 2026-11-27T00:30:49Z, nothing since. Resolves the 2026-11-28 raw entry below in favor of
+  "already stopped," not "hasn't queued today yet." · confirmed · —
+
+- 2026-11-29 · CEO (daily briefing #70) · **A third channel now shows the same unattributed-content
+  signature already seen on Pinterest (2026-11-25→27 holiday-campaign jump) and Instagram
+  (2026-11-20→27 daily cadence, just resolved above): TikTok, dark for 53 consecutive days (last
+  real publish 2026-10-06), now has a 6-post forward queue (2026-11-29T18:00Z→2026-12-04T18:00Z)
+  that appeared with no matching trigger anywhere in a full paginated `list_triggers` pass.**
+  Confirmed via `blotato_list_posts` for TikTok, `status:["scheduled"]` — 6 items, a coherent
+  "Japandi explained one word at a time" micro-series (kanso episode first) plus two-woods-rule,
+  dark-japandi and 2700K-lighting pieces that closely mirror captions already published to
+  Instagram on 2026-11-25/26, suggesting one unified cross-platform content source rather than three
+  independent mysteries. Affiliate-linked items correctly carry the `#ad · Affiliate links...`
+  disclosure sentence; the two non-commercial items correctly carry none. This is public-facing
+  content that reached the live Blotato queue outside the PR/staged-batch review gate — the same
+  standing gap already tracked for Pinterest/Instagram, now on a third channel. Nothing has
+  published yet (all 6 still `scheduled`, first due 2026-11-29T18:00Z, after this briefing), so no
+  SAFEGUARDS violation has shipped — flagging for Cameron's confirmation before then. · raw ·
+  **candidate rule:** when the same unattributed-content signature (coherent on-voice copy, correct
+  disclosure, no matching trigger) appears on a 2nd+ channel, treat it as evidence of one shared
+  source to ask Cameron about once, not a fresh per-channel mystery each time — the same framing
+  already promoted 2026-11-13 for the opposite signal (simultaneous device-bound suspensions).
+
 - 2026-11-28 · CEO (daily briefing #69) · **Instagram's unexplained daily-posting pipeline (8
   consecutive days, 2026-11-20→27, zero matching trigger across 5+ prior checks) has nothing
   scheduled from 2026-11-28 onward and had not posted yet as of this run, breaking what had looked
