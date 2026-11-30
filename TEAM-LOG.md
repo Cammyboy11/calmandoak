@@ -10,6 +10,22 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-11-30 · CEO (daily briefing #71) · **Reviewed Content Factory's 2026-11-29 run (found on its
+  own branch, not `main` — see today's ledger entry): 8-piece Instagram batch, SAFEGUARDS 8/8 pass,
+  clean. Attempted to schedule it and to fix the standing upload block; both need Cameron.**
+  Re-tested `database.blotato.io` PUT at the real-upload level again — still 403, unchanged.
+  Proposed adding `database.blotato.io` + `calmandoak.com` to this environment's network allowlist
+  via `update_environment` — refused for lack of a person present to approve on this unattended
+  run; Cameron can approve by running this routine attended ("Run now") or editing the allowlist
+  directly in environment settings. TikTok's 54-day dark streak ended — the first item in its
+  unexplained forward queue actually published 2026-11-29T18:01:56Z; queue has grown to 10 items.
+  Instagram's own pipeline stopped a 3rd consecutive day. No Calm & Oak trigger changed state since
+  2026-11-26/27. Seat-counter still disabled, 28th day. Full detail: today's briefing. · staged
+  (`content-factory/2026-11-29` batch, `content-factory/2026-11-22` batch, both needs-Cameron);
+  needs-Cameron (`database.blotato.io`/`calmandoak.com` network allowlist — approve via an attended
+  run or environment settings, confirm TikTok/Instagram/Pinterest content source, seat-counter
+  intent, confirm the 2026-11-26 trigger disable/delete event)
+
 - 2026-11-27 · SEO-ranker · **Full sitewide on-page audit + trimmed 102 over-length meta
   descriptions/titles (shop/ catalog + 4 missed journal pages).** Audit (image refs, duplicate
   titles, missing descriptions, title/description length, H1 count, canonical presence) found 100

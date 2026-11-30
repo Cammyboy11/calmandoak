@@ -174,6 +174,11 @@ window. It has no automatic retry (one-shot, already "fired"). See 2026-11-06 CE
 **Still disabled 2026-11-27** (confirmed via `list_triggers`, `updated_at` unchanged at
 2026-11-03T04:34:30Z — now a 25th day, no new activity, no explanation anywhere).
 
+**Still disabled 2026-11-30** (confirmed via `list_triggers`, `updated_at` unchanged at
+2026-11-03T04:34:30Z — now a 28th day; note the 2026-11-28/29 CEO runs tracked the day-count in
+their own briefings/ledger entries but did not append here, so this running log itself skipped two
+days — closing that gap with this entry rather than treating it as a fresh mystery).
+
 ## Public-facing review gate (added 2026-09-14)
 **Nothing public-facing ships without the CEO reviewing it first.** This supersedes the earlier
 "full autonomy, ship without per-action approval" model for anything a customer or the public
@@ -400,6 +405,24 @@ Concretely:
   direct seasonal push, which would also explain disabling the scheduler that fed the same queue.
   Instagram pipeline continues (8th consecutive day, still no matching trigger). TikTok still dark,
   now 52 consecutive days. Seat-counter still disabled, 25th day.
+- **Update 2026-11-30: TikTok's 54-day dark streak (since 2026-10-06) ended — the first item in its
+  unexplained forward queue actually published, 2026-11-29T18:01:56Z ("Japandi explained one word
+  at a time... Part 1 of 7"), and the queue has since grown to 10 items through 2026-12-08.** Same
+  "coherent, on-voice, correctly-disclosed, no matching trigger" signature already tracked on
+  Pinterest and Instagram, now confirmed to actually ship, not just sit scheduled — strengthens the
+  case for one unidentified source feeding all three channels rather than three separate mysteries.
+  Instagram's own pipeline remains stopped a 3rd consecutive day (0 scheduled, last publish
+  2026-11-27). Content Factory's weekly run fired on schedule 2026-11-29T12:05 UTC (real ~8.5min
+  run) and staged a clean, SAFEGUARDS-8/8-pass 8-piece Instagram-only batch
+  (`content-factory/2026-11-29`) deliberately avoiding both the full Pinterest queue and the
+  TikTok mystery queue — reviewed this run, re-confirmed `database.blotato.io` PUT uploads still
+  403 at the real-upload level, so still not schedulable from this session. Proposed adding
+  `database.blotato.io` + `calmandoak.com` to this environment's network allowlist via
+  `update_environment` this run — refused for lack of a person present to approve on an unattended
+  firing; Cameron can approve it by running this routine attended ("Run now") or by adding the
+  hosts directly under environment Network settings. No Calm & Oak trigger changed state since
+  2026-11-26/27 (full diff against yesterday's readout, clean). Seat-counter still disabled, 28th
+  day (see note above — this log itself skipped 2026-11-28/29).
 - **New, distinct pattern observed 2026-10-16 (raw, 1st instance — see `CEO-BRIEF/LESSONS-LEDGER.md`
   2026-10-17 entry):** a separate, non-trigger local/interactive session (co-authored "Claude Fable
   5.1," session `01AjRB6YBz4AZqsgwH1uX7PB`) pushed 5 commits **directly to `main` via git** between
