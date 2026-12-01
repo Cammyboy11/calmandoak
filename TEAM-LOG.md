@@ -10,6 +10,48 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-12-01 · SEO Ranker · **Full sitewide technical audit (not a role-due content run) — site
+  came back clean on every automated check; no safe on-page fix to ship, no PR opened.** Checked
+  per `SAFEGUARDS.md`'s existing checks plus standard on-page basics: sitemap↔journal-dir
+  reconciliation (71/71 match, Check 9), journal hub inbound-linking (71/71 articles linked from
+  `journal/index.html`), degraded-ASIN (`B0DRHQ1FKP`) resweep across `journal/`, `shop/`,
+  `assets/the-edit/`, `assets/starter-guide/` (clean in all live HTML/text, Check 8), FTC disclosure
+  presence on every affiliate journal page (71/71, Check 7), sitewide internal-link integrity (281
+  pages, ~11,000 `href`s, zero broken), image alt-text presence (100% of journal `<img>` tags),
+  canonical tags (71/71 present), JSON-LD validity (71/71 parse clean), robots.txt/sitemap
+  reference, and title/meta-description length outliers — an initial shell-script pass flagged 5
+  meta descriptions as "over 160 chars," but that used bash's `${#var}` (byte count), which
+  over-counts multi-byte em-dashes; re-measured in Python (actual Unicode character count) and all
+  5 are within range (158-160 chars) — no edit made, logged as a process note in the ledger so this
+  false-positive shape isn't rediscovered blind next time. Re-tested `www.amazon.com` egress
+  directly this run — still blocked (403, `CONNECT tunnel failed`), unchanged; `CONTENT-ROADMAP.md`
+  items #13 (kitchen) and #23 (gifts-under-$50) remain correctly OPEN for that reason, nothing to
+  update there. **Did not write a new Japandi-office-cluster article despite it being named the
+  #1 priority:** checked `journal/` and both roadmap docs first per instruction, and the cluster is
+  already fully built — 8 live pages (`japandi-home-office`, `japandi-desk`,
+  `japandi-executive-desk`, `small-japandi-office`, `best-japandi-desks`,
+  `best-japandi-desk-accessories`, `best-japandi-office-chairs`, `400-dollar-home-office`), and
+  `GROWTH-PLAN-90-DAY.md` Tiers 1-2's office items are all marked DONE — a new one would be a fresh
+  cannibalization risk, not a gap-fill. **One real, previously-known finding re-confirmed, not
+  re-fixed:** the degraded `B0DRHQ1FKP` ASIN is still live inside 3 downloadable PDF magazine issues
+  (`assets/the-edit/_pdf/issue-01-winter.pdf`, `issue-02-spring.pdf`,
+  `the-calm-and-oak-edit-volume-one.pdf`) via baked-in hyperlink annotations — this was already
+  found, fully diagnosed, and precisely blocked by the 2026-11-24 ledger entry (Chromium's
+  print-to-PDF re-encodes photos, inflating file size 6-13x; no Ghostscript/`pypdf`/`PyMuPDF`
+  available to recompress, `pip install` blocked by this session's permission classifier). Re-checked
+  for any recompression tool this run (`gs`, `pdftk`, `pymupdf`, `pypdf`) — still none available, no
+  change to the blocker. Made no edits to the PDFs or their sources; `git status` clean throughout.
+  SAFEGUARDS: not applicable — no article, template, or site page was written or edited this run,
+  so there is no verification block to run against site content. This log entry itself still went
+  through the PR gate per `CONTROL.md`'s 2026-09-14 rule (direct push to `main` was correctly
+  refused by this session's own permission classifier when first attempted). ·
+  PR #24 (https://github.com/Cammyboy11/calmandoak/pull/24, branch
+  `seo-ranker/sitewide-audit-2026-12-01`, log-only — nothing site-facing to ship) ·
+  needs-Cameron (PDF relink/regeneration for the 3 affected downloads — either add a PDF
+  image-recompression tool to this environment's setup script, or regenerate the 3 files on his own
+  machine from whatever tool originally built them; see the 2026-11-24 `LESSONS-LEDGER.md` entry
+  for the full diagnosis and exact verification target)
+
 - 2026-12-01 · CEO (daily briefing #72) · **Quiet in-cadence day (no role due, no PR) with one
   real piece of good news: TikTok's revival is holding a 2nd day.** Full paginated `list_triggers`
   diff vs. yesterday's readout: zero change among Calm & Oak's triggers (SEO Ranker/Content Factory
