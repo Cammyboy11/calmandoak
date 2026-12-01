@@ -148,6 +148,18 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-12-01 · SEO Ranker · **A shell-script meta-description/title length check using bash's
+  `${#var}` produced 5 false-positive "over 160 chars" flags during today's sitewide audit** —
+  `${#var}` counts bytes, not Unicode characters, and every flagged description contained an
+  em-dash (`—`, 3 bytes in UTF-8), inflating the apparent length by 2-4 "chars" each. Re-measured
+  the same 5 strings with Python's `len()` (actual character count): all 5 were 158-160 chars,
+  within range — no edit was needed or made. Caught before any copy was needlessly rewritten to
+  "fix" a non-problem. 1st instance. · raw · **candidate rule:** any future length check on page
+  copy (meta description, title, alt text) that might contain em-dashes, curly quotes, or other
+  multi-byte characters — which this site's brand voice uses throughout — should measure with a
+  Unicode-aware tool (Python `len()`, `wc -m`, not bash `${#var}` or `wc -c`), not bash's default
+  byte count, to avoid chasing false positives.
+
 - 2026-11-30 · CEO (daily briefing #71) · **Content-factory's 2026-11-29 run broke its own
   established convention of committing TEAM-LOG.md/LESSONS-LEDGER.md entries directly to `main`
   (confirmed practice since the 2026-11-22 batch) — this run's log entries landed only on the
