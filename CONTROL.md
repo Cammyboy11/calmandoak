@@ -179,6 +179,15 @@ window. It has no automatic retry (one-shot, already "fired"). See 2026-11-06 CE
 their own briefings/ledger entries but did not append here, so this running log itself skipped two
 days — closing that gap with this entry rather than treating it as a fresh mystery).
 
+**Still disabled 2026-12-01** (confirmed via `list_triggers`, `updated_at` unchanged at
+2026-11-03T04:34:30Z — now a 29th day, no new activity, no explanation anywhere). Separately,
+**TikTok's revival is holding**: a 2nd clean publish overnight (2026-11-30T18:01:36Z), forward
+queue now 8 items through 2026-12-08, still zero matching trigger. Instagram pipeline now a 4th
+consecutive dark day (last publish 2026-11-27). Pinterest drew down normally to 124 items/24-day
+runway (through 2026-12-25), still well clear of the urgent line. Re-tested `database.blotato.io`
+at the real-upload level again — still 403, unchanged. No trigger-set change vs. yesterday's
+readout (full paginated diff, clean).
+
 ## Public-facing review gate (added 2026-09-14)
 **Nothing public-facing ships without the CEO reviewing it first.** This supersedes the earlier
 "full autonomy, ship without per-action approval" model for anything a customer or the public

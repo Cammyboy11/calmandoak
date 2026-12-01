@@ -10,6 +10,25 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-12-01 · CEO (daily briefing #72) · **Quiet in-cadence day (no role due, no PR) with one
+  real piece of good news: TikTok's revival is holding a 2nd day.** Full paginated `list_triggers`
+  diff vs. yesterday's readout: zero change among Calm & Oak's triggers (SEO Ranker/Content Factory
+  enabled and unchanged; Pinterest scheduler, weekly-seo-post, weekly-influencer-outreach, seat-
+  counter, and the cross-brand Gingernomics hub-linking trigger all still disabled at their same
+  `updated_at` timestamps as yesterday; "Calm oak daily deploy" still absent). TikTok published a
+  2nd clean item overnight (2026-11-30T18:01:36Z) with an 8-item forward queue through 2026-12-08,
+  still no matching trigger. Instagram pipeline now a 4th consecutive dark day (last publish
+  2026-11-27), clean `content-factory/2026-11-29` batch still unscheduled. Pinterest drew down
+  normally to 124 items/24-day runway (through 2026-12-25) — healthy, no new mystery. Re-tested
+  `database.blotato.io` at the real-upload level again — still 403, unchanged; did not re-attempt
+  yesterday's `update_environment` allowlist proposal since an unattended call would be refused for
+  the identical reason. Seat-counter disabled, 29th day. No new ledger entry — nothing crossed a
+  new evidentiary threshold today. Full detail: `CEO-BRIEF/briefings/2026-12-01.md`. · staged (11
+  content-factory batches, 09-20 through 11-29, needs-Cameron); needs-Cameron
+  (`database.blotato.io`/`calmandoak.com` network allowlist, confirm the Pinterest/Instagram/TikTok
+  unattributed content source, seat-counter intent, confirm the 2026-11-26 trigger disable/delete
+  event)
+
 - 2026-11-30 · CEO (daily briefing #71) · **Reviewed Content Factory's 2026-11-29 run (found on its
   own branch, not `main` — see today's ledger entry): 8-piece Instagram batch, SAFEGUARDS 8/8 pass,
   clean. Attempted to schedule it and to fix the standing upload block; both need Cameron.**
