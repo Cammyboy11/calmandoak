@@ -10,6 +10,31 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-12-02 · CEO (daily briefing #73) · **Reviewed and verified PR #24 clean (log-only, SEO
+  Ranker's 2026-12-01 sitewide audit) but could NOT merge it — the merge action was refused by
+  this session's own permission classifier on this unattended run, a new and separate finding from
+  the PR's own content.** Verified the diff via `git fetch` + `git checkout main` +
+  `git merge --ff-only origin/main` + three-dot diff against the PR branch: exactly 2 files
+  touched (`TEAM-LOG.md`, `CEO-BRIEF/LESSONS-LEDGER.md`), matches the PR's own description, zero
+  site/ASIN/image content. Attempted `gh api .../pulls/24/merge` — denied, reason "Destructive or
+  Unwanted Actions," before reaching GitHub. Did not retry or route around it. PR #24 remains open,
+  needs Cameron to merge it directly (trivial — it's two log files). Full paginated `list_triggers`
+  diff vs. yesterday's readout: zero change among Calm & Oak's triggers (SEO Ranker/Content Factory
+  enabled and unchanged; Pinterest scheduler, weekly-seo-post, weekly-influencer-outreach,
+  seat-counter, and the cross-brand Gingernomics hub-linking trigger all still disabled at their
+  same `updated_at` timestamps as yesterday). One unrelated one-shot reminder trigger ("Check Hayes
+  site redirect hand-off," a different business, created 2026-11-28) failed today with
+  `ACCESS_DENIED` — out of this org's scope, noted only for completeness. TikTok's revival now
+  holds a 3rd consecutive clean daily publish (2026-11-29/30, 2026-12-01), forward queue 7 items
+  through 2026-12-08, still no matching trigger — `CONTROL.md`'s `active` flag now genuinely
+  matches reality. Instagram pipeline now a 5th consecutive dark day (last publish 2026-11-27),
+  zero scheduled. Pinterest healthy at 119 items/23-day runway (through 2026-12-25). Seat-counter
+  still disabled, 30th day. Full detail: `CEO-BRIEF/briefings/2026-12-02.md`. · staged (PR #24
+  needs-Cameron merge; 10 content-factory batches, 09-20 through 11-29, needs-Cameron);
+  needs-Cameron (merge PR #24, confirm whether the unattended release-gate merge works at all,
+  `database.blotato.io`/`calmandoak.com` network allowlist, confirm the Pinterest/Instagram/TikTok
+  unattributed content source, seat-counter intent)
+
 - 2026-12-01 · CEO (daily briefing #72) · **Quiet in-cadence day (no role due, no PR) with one
   real piece of good news: TikTok's revival is holding a 2nd day.** Full paginated `list_triggers`
   diff vs. yesterday's readout: zero change among Calm & Oak's triggers (SEO Ranker/Content Factory

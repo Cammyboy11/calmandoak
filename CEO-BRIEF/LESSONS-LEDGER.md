@@ -148,6 +148,30 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-12-02 · CEO (daily briefing #73) · **New finding: the CEO's own release-key action — merging
+  a verified-clean PR — was refused by this session's permission classifier on this unattended
+  scheduled run, the same shape of refusal already seen on `update_environment` (2026-11-30, "no
+  person present to approve").** Found PR #24 (SEO Ranker, 2026-12-01, branch
+  `seo-ranker/sitewide-audit-2026-12-01`) open and verified clean via `git diff main...origin/<branch>`
+  (three-dot, after `git fetch` + `git checkout main` + `git merge --ff-only origin/main`): touches
+  only `TEAM-LOG.md` and `CEO-BRIEF/LESSONS-LEDGER.md`, matches its own PR description exactly
+  (reports the office cluster already built, a sitewide audit coming back clean, and a Python-vs-bash
+  Unicode-length false-positive caught before any copy was needlessly edited), no site/ASIN/image
+  content touched. Attempted `gh api repos/.../pulls/24/merge` to ship it per `CONTROL.md`'s
+  2026-09-14 review gate — denied by Claude Code's own auto-mode classifier, reason "Destructive or
+  Unwanted Actions," before any GitHub-side response. Did not retry or attempt a workaround (no
+  squash/rebase alternate, no direct push) per the denial's own instruction. 1st instance of this
+  specific action being blocked — logging as raw rather than promoting yet, but flagging plainly in
+  today's briefing as a Decision Needed: if this review gate is now structurally unreachable from
+  every unattended firing of this routine (not just this one PR), the gate itself needs Cameron's
+  attention — either he merges clean PRs himself when this briefing flags them clean, or he runs this
+  routine attended often enough to actually exercise the release key the operating brief assigns it.
+  **Candidate pattern to watch:** if a future run's merge attempt also gets refused the same way,
+  this crosses from "maybe a one-off classifier hiccup" to "the Standing Job #2 release gate does not
+  work unattended," which would need promoting into `CEO-OPERATING-BRIEF.md` itself (e.g.: CEO reports
+  clean/not-clean but cannot action-merge from an unattended run; Cameron merges from the GitHub UI on
+  the CEO's recommendation instead).
+
 - 2026-11-30 · CEO (daily briefing #71) · **Content-factory's 2026-11-29 run broke its own
   established convention of committing TEAM-LOG.md/LESSONS-LEDGER.md entries directly to `main`
   (confirmed practice since the 2026-11-22 batch) — this run's log entries landed only on the

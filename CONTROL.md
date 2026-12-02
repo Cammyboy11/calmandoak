@@ -188,6 +188,23 @@ runway (through 2026-12-25), still well clear of the urgent line. Re-tested `dat
 at the real-upload level again — still 403, unchanged. No trigger-set change vs. yesterday's
 readout (full paginated diff, clean).
 
+**Still disabled 2026-12-02** (confirmed via `list_triggers`, `updated_at` unchanged at
+2026-11-03T04:34:30Z — now a 30th day, no new activity, no explanation anywhere). Separately,
+**TikTok's revival now holds a 3rd consecutive clean daily publish** (2026-11-29, -30, 2026-12-01,
+each a real post with growing view counts), forward queue 7 items through 2026-12-08, still zero
+matching trigger — `active` flag now genuinely matches reality for 4 running days. Instagram
+pipeline now a 5th consecutive dark day (last publish 2026-11-27T00:30Z), zero scheduled items in
+the window checked — `active` flag still contradicted. Pinterest queue 119 items/23-day runway
+(2026-12-02→2026-12-25), healthy, well clear of the urgent line. Did not re-test
+`database.blotato.io` at the real-upload level this run (carried forward from 2026-11-30's last
+confirmed 403). No trigger-set change vs. yesterday's readout (full paginated diff, clean) beyond
+an unrelated one-shot reminder trigger for a different business ("Check Hayes site redirect
+hand-off," out of this org's scope). **New, separate finding this run: PR #24 (SEO Ranker,
+log-only, verified clean) could not be merged — the merge action itself was refused by this
+session's own permission classifier on this unattended firing. See today's `LESSONS-LEDGER.md`
+entry and today's Decision Needed — this is a question about whether Standing Job #2's release
+gate works unattended at all, not about PR #24's content.**
+
 ## Public-facing review gate (added 2026-09-14)
 **Nothing public-facing ships without the CEO reviewing it first.** This supersedes the earlier
 "full autonomy, ship without per-action approval" model for anything a customer or the public
