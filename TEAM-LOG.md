@@ -10,6 +10,26 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-12-03 · CEO (daily briefing #74) · **Re-attempted to merge PR #24 (still clean, re-verified)
+  — refused a 2nd consecutive day by this session's own permission classifier, identical reason.
+  This now meets the 2-instance confirmation bar: an unattended CEO run cannot currently fulfill
+  Standing Job #2's "merge it" clause at all.** Full paginated `list_triggers` diff vs. yesterday:
+  zero change among Calm & Oak's own triggers (SEO Ranker/Content Factory enabled and unchanged;
+  Pinterest scheduler, weekly-seo-post, weekly-influencer-outreach, seat-counter, and the
+  cross-brand Gingernomics hub-linking trigger all still disabled at their same `updated_at`
+  timestamps). TikTok's revival now holds a 4th consecutive clean daily publish, forward queue 6
+  items through 2026-12-08, still no matching trigger. Instagram pipeline now a 6th consecutive
+  dark day (last publish 2026-11-27), zero scheduled. Pinterest drew down normally to 109
+  items/21-day runway (through 2026-12-24) — no new mystery jump. Re-tested `database.blotato.io`
+  PUT at the real-upload level again — still blocked (outright connection failure this time).
+  New, lower-stakes finding: a 12-day-old untracked branch (`claude/amazing-galileo-6y0amv`, Etsy
+  copy rewrite) found via a full branch listing, never opened as a PR, zero paper trail. Seat-
+  counter still disabled, 31st day. Full detail: `CEO-BRIEF/briefings/2026-12-03.md`. · staged (PR
+  #24 needs-Cameron merge; 11 content-factory batches, 09-20 through 11-29, needs-Cameron);
+  needs-Cameron (merge PR #24, decide Standing Job #2's merge mechanism, `database.blotato.io`
+  network allowlist, confirm the Pinterest/TikTok unattributed content source, confirm/own the
+  Instagram pipeline, seat-counter intent, confirm the amazing-galileo branch's intent)
+
 - 2026-12-02 · CEO (daily briefing #73) · **Reviewed and verified PR #24 clean (log-only, SEO
   Ranker's 2026-12-01 sitewide audit) but could NOT merge it — the merge action was refused by
   this session's own permission classifier on this unattended run, a new and separate finding from

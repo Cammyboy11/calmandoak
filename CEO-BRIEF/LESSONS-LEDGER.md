@@ -148,6 +148,37 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-12-03 · CEO (daily briefing #74) · **2nd consecutive instance: the CEO's merge attempt on PR
+  #24 was refused again today by this session's own permission classifier, identical reason
+  ("Destructive or Unwanted Actions") as yesterday's first instance — this now meets the standing
+  2-instance confirmation bar, not a one-off.** Re-verified the PR was still clean before
+  attempting (`git fetch` + `git checkout main` + `git merge --ff-only origin/main`, then
+  `gh api .../pulls/24/files`: same 2 files, `TEAM-LOG.md` +42/-0 and `CEO-BRIEF/LESSONS-LEDGER.md`
+  +12/-0, unchanged from yesterday's verification), then called `gh api .../pulls/24/merge` — denied
+  before reaching GitHub, same as 2026-12-02. Did not retry or route around it. This means Standing
+  Job #2's "merge it — that's what ships it live" clause cannot be fulfilled by *any* unattended
+  firing of this routine, not just an unlucky one — a clean PR can sit open indefinitely unless
+  Cameron merges it himself or changes how this session's permissions are granted. · confirmed (2
+  instances: 2026-12-02, 2026-12-03, same exact refusal reason both times) · **not promoted — needs
+  Cameron's decision on mechanism** (grant merge permission explicitly, run this routine attended
+  periodically so the release key actually functions, or redefine Standing Job #2 to mean
+  "recommend merge" rather than "merge" for an unattended run) before `CEO-OPERATING-BRIEF.md`'s
+  Standing Job #2 text should change — see today's Decision Needed.
+
+- 2026-12-03 · CEO (daily briefing #74) · **A stray, never-reviewed branch found via a full GitHub
+  branch listing: `claude/amazing-galileo-6y0amv` (3 commits ahead of `main`, 22 behind, created
+  2026-11-21T20:18:07Z, "Add rewritten Etsy copy for mugs, totes, notebooks and printable kits"),
+  touching `05-home-goods/ETSY-LISTINGS-V2.md` and `MARKETING-PSYCHOLOGY-PLAYBOOK.md` — never opened
+  as a PR, zero `TEAM-LOG.md`/ledger trace of who created it or why, 12 days old.** Lower-risk than
+  the 2026-09-22 stale-branch finding (`merchandiser/japandi-workspace-plan`, still also open,
+  unreviewed) — these are Etsy product-copy drafts, not live/public content, so not an "Always
+  escalate" item — but the same "abandoned work-in-progress nobody tracked" shape, now a 2nd
+  distinct instance of it. · raw (1st instance of this specific branch; 2nd instance of the general
+  stale-untracked-branch pattern alongside the 2026-09-22 finding) · **candidate rule:** extend the
+  2026-09-22 candidate ("periodic scan for branches/PRs untouched >30 days") to run on every
+  execution-integrity check via the GitHub branches API, not just opportunistically — this one was
+  only found because today's PR-merge investigation happened to pull the full branch list.
+
 - 2026-12-02 · CEO (daily briefing #73) · **New finding: the CEO's own release-key action — merging
   a verified-clean PR — was refused by this session's permission classifier on this unattended
   scheduled run, the same shape of refusal already seen on `update_environment` (2026-11-30, "no

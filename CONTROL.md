@@ -188,6 +188,21 @@ runway (through 2026-12-25), still well clear of the urgent line. Re-tested `dat
 at the real-upload level again — still 403, unchanged. No trigger-set change vs. yesterday's
 readout (full paginated diff, clean).
 
+**Still disabled 2026-12-03** (confirmed via `list_triggers`, `updated_at` unchanged at
+2026-11-03T04:34:30Z — now a 31st day, no new activity, no explanation anywhere). Separately,
+**TikTok's revival now holds a 4th consecutive clean daily publish** (2026-11-29 through 12-02),
+forward queue 6 items through 2026-12-08, still zero matching trigger. Instagram pipeline now a
+6th consecutive dark day (last publish 2026-11-27), zero scheduled. Pinterest drew down normally
+to 109 items/21-day runway (2026-12-03→2026-12-24) — no new mystery jump this time, a healthy,
+explicable decrease from yesterday's 119/23. Re-tested `database.blotato.io` at the real-upload
+level again this run (presigned URL issued fine; the actual `PUT` failed outright, connection
+refused, same host) — still blocked. No Calm & Oak trigger changed state vs. yesterday's readout
+(full paginated diff, clean) beyond the same out-of-scope "Check Hayes site redirect hand-off"
+one-shot failing again with `ACCESS_DENIED`. **New finding this run: attempted to merge PR #24
+again (it was refused yesterday) — refused a 2nd consecutive day by this session's own permission
+classifier, identical reason. See today's `LESSONS-LEDGER.md` entry and Decision Needed — this is
+now a confirmed, not speculative, pattern.**
+
 **Still disabled 2026-12-02** (confirmed via `list_triggers`, `updated_at` unchanged at
 2026-11-03T04:34:30Z — now a 30th day, no new activity, no explanation anywhere). Separately,
 **TikTok's revival now holds a 3rd consecutive clean daily publish** (2026-11-29, -30, 2026-12-01,
@@ -206,6 +221,14 @@ entry and today's Decision Needed — this is a question about whether Standing 
 gate works unattended at all, not about PR #24's content.**
 
 ## Public-facing review gate (added 2026-09-14)
+- **Update 2026-12-03: PR #24's merge, refused yesterday, was refused again today by the identical
+  permission-classifier reason — a 2nd consecutive instance, now meeting this org's standard
+  2-instance confirmation bar.** Re-verified the PR's diff first (unchanged: `TEAM-LOG.md` +42/-0,
+  `CEO-BRIEF/LESSONS-LEDGER.md` +12/-0, log-only), then `gh api .../pulls/24/merge` was denied
+  before reaching GitHub ("Destructive or Unwanted Actions"), same as 2026-12-02. This means
+  Standing Job #2's "merge it" clause cannot currently be fulfilled by any unattended firing of
+  this routine — not a fluke. PR #24 remains open, needs Cameron to merge it directly. See today's
+  `CEO-BRIEF/LESSONS-LEDGER.md` entry and today's Decision Needed.
 **Nothing public-facing ships without the CEO reviewing it first.** This supersedes the earlier
 "full autonomy, ship without per-action approval" model for anything a customer or the public
 actually sees — that model still holds for internal/staged work (drafting, building, QA-ing).
