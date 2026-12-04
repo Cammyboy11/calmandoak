@@ -188,6 +188,21 @@ runway (through 2026-12-25), still well clear of the urgent line. Re-tested `dat
 at the real-upload level again — still 403, unchanged. No trigger-set change vs. yesterday's
 readout (full paginated diff, clean).
 
+**Still disabled 2026-12-04** (confirmed via `list_triggers`, `updated_at` unchanged at
+2026-11-03T04:34:30Z — now a 32nd day, no new activity, no explanation anywhere). Separately,
+**TikTok's revival now holds a 5th consecutive clean daily publish** (2026-11-29 through 12-03),
+forward queue 5 items through 2026-12-08, still zero matching trigger. Instagram pipeline now a
+7th consecutive dark day (last publish 2026-11-27), zero scheduled. Pinterest held flat at 109
+items but the forward end-date advanced one day (2026-12-04→2026-12-25, was →2026-12-24
+yesterday) — same holiday-campaign content already identified 2026-11-26/27, being quietly topped
+up at the far end by roughly what the disabled scheduler would have drawn down at the near end;
+runway steady at 21-22 days, not urgent. Did not re-test `database.blotato.io` at the real-upload
+level this run (carried forward from 2026-12-03's confirmed outright connection failure). No Calm
+& Oak trigger changed state vs. yesterday's readout (full paginated diff, 2 pages/11 entries,
+clean) beyond the same out-of-scope "Check Hayes site redirect hand-off" one-shot failing again
+with `ACCESS_DENIED`. **Attempted to merge PR #24 a 3rd consecutive day — refused again, identical
+reason. See today's `LESSONS-LEDGER.md` entry — closes any remaining doubt this is a one-off.**
+
 **Still disabled 2026-12-03** (confirmed via `list_triggers`, `updated_at` unchanged at
 2026-11-03T04:34:30Z — now a 31st day, no new activity, no explanation anywhere). Separately,
 **TikTok's revival now holds a 4th consecutive clean daily publish** (2026-11-29 through 12-02),
@@ -221,6 +236,10 @@ entry and today's Decision Needed — this is a question about whether Standing 
 gate works unattended at all, not about PR #24's content.**
 
 ## Public-facing review gate (added 2026-09-14)
+- **Update 2026-12-04: PR #24's merge was refused a 3rd consecutive day, identical reason.** Same
+  verification first (diff unchanged, 2 log-only files), then `gh api .../pulls/24/merge` denied
+  before reaching GitHub, same as 2026-12-02/03. Still open, still clean, still needs Cameron to
+  merge it directly or decide the mechanism per the standing Decision Needed.
 - **Update 2026-12-03: PR #24's merge, refused yesterday, was refused again today by the identical
   permission-classifier reason — a 2nd consecutive instance, now meeting this org's standard
   2-instance confirmation bar.** Re-verified the PR's diff first (unchanged: `TEAM-LOG.md` +42/-0,

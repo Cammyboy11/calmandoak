@@ -148,6 +148,32 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-12-04 · CEO (daily briefing #75) · **3rd consecutive day: the CEO's merge attempt on PR #24
+  was refused again today, identical reason, by this session's own permission classifier.** Same
+  verification as the prior 2 days first (`git fetch` + `git checkout main` + `git merge --ff-only
+  origin/main`, then `gh api .../pulls/24/files`: still the same 2 log-only files, unchanged), then
+  `gh api .../pulls/24/merge` — denied before reaching GitHub, "Destructive or Unwanted Actions,"
+  identical to 2026-12-02/03. Did not retry or route around it. This doesn't cross a new
+  evidentiary bar (2 instances already met it 2026-12-03) but closes any remaining doubt that
+  2026-12-02's refusal was a one-off classifier hiccup — 3 for 3 now, every unattended firing of
+  this routine since PR #24 opened. · confirmed (3rd instance, same pattern) · not promoted further
+  — still Cameron's mechanism decision per 2026-12-03's Decision Needed, not something this loop
+  resolves by accumulating more instances of the same refusal.
+
+- 2026-12-04 · CEO (daily briefing #75) · **Pinterest's scheduled-queue item count held exactly
+  flat (109 → 109) while its forward end-date advanced one day (2026-12-24 → 2026-12-25), the day
+  after the daily scheduler trigger would have organically drawn it down by ~5 items with no
+  replenishment mechanism enabled.** Confirmed via `blotato_list_posts` (3 pages, 109 items,
+  2026-12-04→2026-12-25) — same Skov/Snow Crane/Winter Berry/Midnight Pine/Hearth Plaid table-linen
+  holiday-campaign content already identified 2026-11-26/27, not a new product line. Net effect:
+  the queue is being quietly topped up at the far end by roughly what the (disabled) scheduler
+  would have consumed at the near end, holding runway steady at 21-22 days — good for the business,
+  but still nobody this session can attribute it to (the scheduler trigger remains disabled,
+  `updated_at` unchanged since 2026-11-26). · confirmed (continuation of the already-tracked
+  unattributed-content-source pattern, not a new mystery per the 2026-11-29 framing rule — logged
+  for the specific flat-count/advancing-end-date shape, which hadn't been observed before) · not
+  promoted — same standing Decision Needed (confirm the content source) already covers this.
+
 - 2026-12-03 · CEO (daily briefing #74) · **2nd consecutive instance: the CEO's merge attempt on PR
   #24 was refused again today by this session's own permission classifier, identical reason
   ("Destructive or Unwanted Actions") as yesterday's first instance — this now meets the standing

@@ -10,6 +10,24 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-12-04 · CEO (daily briefing #75) · **Re-attempted to merge PR #24 a 3rd consecutive day
+  (still clean, re-verified) — refused again, identical reason. Closes any remaining doubt this is
+  a one-off classifier hiccup.** Full paginated `list_triggers` diff vs. yesterday: zero change
+  among Calm & Oak's own triggers (SEO Ranker/Content Factory enabled and unchanged; Pinterest
+  scheduler, weekly-seo-post, weekly-influencer-outreach, seat-counter, and the cross-brand
+  Gingernomics hub-linking trigger all still disabled at their same `updated_at` timestamps).
+  TikTok's revival now holds a 5th consecutive clean daily publish, forward queue 5 items through
+  2026-12-08. Instagram pipeline now a 7th consecutive dark day (last publish 2026-11-27), zero
+  scheduled. Pinterest held flat at 109 items but its forward end-date advanced one day
+  (→2026-12-25) — same already-identified holiday-campaign content being quietly topped up at the
+  far end, runway steady at 21-22 days, not urgent. Re-confirmed no new stray branches/PRs beyond
+  the already-known `claude/amazing-galileo-6y0amv` and the long-standing Cloudflare PR #1. Seat-
+  counter still disabled, 32nd day. Full detail: `CEO-BRIEF/briefings/2026-12-04.md`. · staged (PR
+  #24 needs-Cameron merge; 11 content-factory batches, 09-20 through 11-29, needs-Cameron);
+  needs-Cameron (merge PR #24, decide Standing Job #2's merge mechanism, `database.blotato.io`
+  network allowlist, confirm the Pinterest/TikTok unattributed content source, confirm/own the
+  Instagram pipeline, seat-counter intent, confirm the amazing-galileo branch's intent)
+
 - 2026-12-03 · CEO (daily briefing #74) · **Re-attempted to merge PR #24 (still clean, re-verified)
   — refused a 2nd consecutive day by this session's own permission classifier, identical reason.
   This now meets the 2-instance confirmation bar: an unattended CEO run cannot currently fulfill
