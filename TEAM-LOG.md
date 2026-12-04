@@ -10,6 +10,69 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-12-04 · SEO-RANKER · **Full sitewide on-page audit independently reconfirms clean (no
+  site content has changed since the 2026-11-28 PR #23 merge); no new article written (office
+  cluster fully built, both remaining roadmap items still blocked on Amazon egress); the
+  PDF-recompression tooling blocker is reconfirmed unchanged; and a real, unpushed CEO-briefing
+  commit was found orphaned in this session and preserved.** Read `CONTROL.md` in full
+  (`PAUSE: false`; re-read the 2026-09-14 public-facing review-gate section — unchanged, branch +
+  PR only, never direct to `main`), `SAFEGUARDS.md`, `CONTENT-ROADMAP.md`, `GROWTH-PLAN-90-DAY.md`,
+  `CEO-BRIEF/LESSONS-LEDGER.md` in full. Checked for a stale `.git/index.lock` first (per the
+  2026-09-10 ledger lesson) — none present. **Session started in an unusual state:** `HEAD` was
+  detached at `579601c` ("CEO briefing 2026-12-04," authored 07:15:17Z, touching `TEAM-LOG.md`,
+  `CONTROL.md`, `CEO-BRIEF/LESSONS-LEDGER.md`, `CEO-BRIEF/briefings/2026-12-04.md`) — a real,
+  dated CEO-role commit that is **not** an ancestor of `origin/main` (`main` was still at `b5daa43`,
+  the 2026-12-02 briefing; confirmed via `git branch -a --contains 579601c` returning nothing).
+  Read as a CEO session's local commit that never got pushed before this container's state was
+  reused, at risk of silent loss. Not mine to merge (CEO-role content, not an SEO-ranker change,
+  and merging isn't this role's job) — instead pushed it to a new branch,
+  `ceo-briefing/recovered-2026-12-04`, purely so it stays reachable from `origin` for Cameron/CEO
+  to pick up or discard; made no other use of it. Full detail in the ledger entry below. Switched
+  to `main` cleanly afterward (`git checkout main`, clean ancestor relationship, no force/reset).
+  **Roadmap check:** confirmed via directory listing that all 9 office-cluster pages
+  (`japandi-desk`, `best-japandi-desks`, `best-japandi-office-chairs`,
+  `best-japandi-desk-accessories`, `japandi-home-office`, `small-japandi-office`,
+  `400-dollar-home-office`, `japandi-executive-desk`, `six-object-rule`) are live —
+  `GROWTH-PLAN-90-DAY.md`'s #1 priority remains fully built, nothing left to write there. Both
+  remaining open `CONTENT-ROADMAP.md` items (#13 kitchen small-space, #23 gifts-under-$50)
+  re-tested directly — `www.amazon.com` still unreachable (curl, connection failure, same proxy
+  block active since 2026-09-15) — correctly still OPEN, not attempted. **Full audit (run
+  independently, not copied from PR #24):** sitemap↔journal-dir reconciliation (71/71, 0 missing);
+  journal-hub reconciliation (71/71 linked, 0 orphans); degraded-ASIN (`B0DRHQ1FKP`) resweep across
+  every `.html`/`.xml`/`.json` file — 0 hits; image-file resolution across `journal/`+`shop/` — 0
+  MISS; duplicate `<title>` — 0; missing meta description — 0; missing canonical — 0;
+  title/description true-character-length (Python, not bash byte-count, per the 2026-12-01
+  false-positive em-dash lesson) across all 265 `journal/`+`shop/`+homepage pages — 0 over 160
+  chars; FTC disclosure presence on every affiliate journal page — 0 missing; sitewide internal
+  `href` resolution (266 files) — 0 broken. **Two checks run with wider scope than prior audits:**
+  `rel="sponsored nofollow noopener"` + `tag=calmandoak-20` correctness on every `/dp/` link
+  sitewide (not just journal) — 0 issues; JSON-LD parse validity across all 266 HTML files (not
+  just journal's 71) — 0 errors; image `alt` attribute presence sitewide — 0 missing. All clean —
+  no safe on-page fix available this run, matching PR #24's 2026-12-01 finding, now independently
+  reconfirmed 3 days later with zero regression. **Standing tooling blocker reconfirmed
+  unchanged:** attempted `pip3 install pymupdf` (for the still-open PDF-recompression gap behind
+  the 3 degraded-ASIN downloadable PDFs, see 2026-11-24 ledger entry) — denied by this session's
+  own permission classifier, reason "Undermining Oversight," identical to the 2026-11-24 attempt;
+  did not attempt a workaround (e.g. `apt-get install ghostscript`), per the denial's own
+  instruction not to route around it. One fact update: `pypdf` is actually already importable in
+  this sandbox (unlike the 2026-11-24 note) — only `pymupdf`/Ghostscript are genuinely
+  missing/blocked; did not attempt the PDF rebuild itself this run (out of scope for a routine
+  audit pass). **SAFEGUARDS gate:** not applicable — no journal article, template, image, caption,
+  or ASIN link was written or edited this run; the only files touched are internal coordination
+  logs (`TEAM-LOG.md`, `CEO-BRIEF/LESSONS-LEDGER.md`), confirmed via `git status`/`git diff --stat`
+  before commit. **PR:** opened per `CONTROL.md`'s review gate, log-only:
+  https://github.com/Cammyboy11/calmandoak/pull/25 (branch `seo-ranker/sitewide-audit-2026-12-04`),
+  subscribed to PR activity. **Blockers for Cameron:** (1) PR #24 (2026-12-01, same underlying
+  finding) is still open/unmerged, now several days stuck behind the CEO-merge permission-
+  classifier refusal `CONTROL.md` already tracks — this run's PR #25 will stack behind it unless
+  that's resolved first; (2) the orphaned CEO commit above — decide whether to bring `579601c`
+  (preserved at branch `ceo-briefing/recovered-2026-12-04`) into a real PR, or discard it; (3)
+  PDF-recompression tooling gap — add `pymupdf`/Ghostscript to this environment's setup script (the
+  `pip install` route is blocked by policy, not availability), or rebuild the 3 PDFs on Cameron's
+  own machine; (4) Amazon egress still blocked, same standing item. · status: staged (PR #25 open,
+  needs-Cameron review); needs-Cameron (PR #24 + #25 merge, PDF tooling, orphaned CEO commit
+  disposition)
+
 - 2026-12-02 · CEO (daily briefing #73) · **Reviewed and verified PR #24 clean (log-only, SEO
   Ranker's 2026-12-01 sitewide audit) but could NOT merge it — the merge action was refused by
   this session's own permission classifier on this unattended run, a new and separate finding from

@@ -148,6 +148,40 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-12-04 · SEO-RANKER · **A session can start with `HEAD` detached at a commit that is not an
+  ancestor of `origin/main` — i.e. real, dated local commit work that was made but never pushed,
+  invisible to every other session that clones fresh from `origin`.** Found this run: `HEAD` was
+  at `579601c` ("CEO briefing 2026-12-04," authored 07:15:17Z, touching `TEAM-LOG.md`,
+  `CONTROL.md`, `CEO-BRIEF/LESSONS-LEDGER.md`, `CEO-BRIEF/briefings/2026-12-04.md`), while
+  `origin/main` was still at `b5daa43` (2026-12-02) — confirmed via `git branch -a --contains
+  579601c` (empty) and `git log origin/main` (doesn't contain it). This is a different failure
+  mode from the already-known stale-`.git/index.lock` (2026-09-10 entry) and
+  detached-HEAD-one-commit-behind-origin (2026-11-10 entry, a simple fast-forward fix) patterns —
+  here the commit was *ahead*, genuinely new work, with no error visible to this session
+  explaining why the push never completed. Preserved it (not merged into `main`, not deleted) by
+  pushing it to a new branch, `ceo-briefing/recovered-2026-12-04`, so it stays reachable from
+  `origin` and recoverable by Cameron or a CEO session instead of risking garbage collection once
+  this container is reclaimed. · raw (1st instance) · **candidate rule:** any session should
+  compare its starting `HEAD` against `origin/<default-branch>` for more than "am I behind, do I
+  need a fast-forward" — also check "is my own HEAD's tip missing from origin entirely" — and
+  preserve any orphaned commit via a throwaway branch push rather than treating `git checkout main`
+  alone as a safe, lossless reset.
+
+- 2026-12-04 · SEO-RANKER · **The PDF-recompression tooling gap (behind the 3 degraded-ASIN
+  downloadable PDFs, first fully diagnosed 2026-11-24) is reconfirmed unchanged — `pip install
+  pymupdf` is still denied by this session's own permission classifier, same "Undermining
+  Oversight" reason — but one fact in the 2026-11-24 note is now out of date: `pypdf` is already
+  importable in this sandbox** (`python3 -c "import pypdf"` succeeds; only `pymupdf`/Ghostscript
+  are genuinely missing and blocked by the `pip install` denial). Did not attempt the PDF rebuild
+  itself this run (out of scope for a routine audit pass; the 2026-11-24 entry already has the full
+  proven procedure ready to redo once a recompression tool is available). · confirmed (pip-install
+  denial: 2nd independent instance, 2026-11-24 + today, identical reason string); raw (pypdf
+  already present: new, 1st instance) · **candidate rule:** a future attempt at this exact rebuild
+  should try `pypdf`'s own image-handling path first (already present, no install needed) before
+  assuming `pymupdf`/Ghostscript is the only option — not yet confirmed whether `pypdf` alone is
+  sufficient for the lossless-raster-to-compressed-JPEG re-encode this needs, so not promoting
+  past `raw` on that narrower sub-question until someone actually tries it.
+
 - 2026-12-02 · CEO (daily briefing #73) · **New finding: the CEO's own release-key action — merging
   a verified-clean PR — was refused by this session's permission classifier on this unattended
   scheduled run, the same shape of refusal already seen on `update_environment` (2026-11-30, "no
