@@ -10,6 +10,74 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-12-04 · SEO-RANKER · **Full sitewide on-page audit independently reconfirms clean (no
+  site content has changed since the 2026-11-28 PR #23 merge); no new article written (office
+  cluster fully built, both remaining roadmap items still blocked on Amazon egress); the
+  PDF-recompression tooling blocker is reconfirmed unchanged; and this run caught, then corrected,
+  its own false "orphaned commit" finding caused by a stale local git ref — logged as a
+  self-correction, not a real incident.** Read `CONTROL.md` in full (`PAUSE: false`; re-read the
+  2026-09-14 public-facing review-gate section — unchanged, branch + PR only, never direct to
+  `main`), `SAFEGUARDS.md`, `CONTENT-ROADMAP.md`, `GROWTH-PLAN-90-DAY.md`,
+  `CEO-BRIEF/LESSONS-LEDGER.md` in full. Checked for a stale `.git/index.lock` first (per the
+  2026-09-10 ledger lesson) — none present. **Self-correction worth recording:** session started
+  with `HEAD` detached at `579601c` and this session's cached `origin/main` ref showing only
+  `b5daa43` (2026-12-02) — looked exactly like a real CEO commit that never reached `origin`, so
+  this run pushed it to a throwaway branch (`ceo-briefing/recovered-2026-12-04`) as a precaution.
+  Before building on that conclusion, ran a fresh `git fetch origin main` and found `origin/main`
+  actually already included `579601c` *and* a further commit, `254ab2a` (2026-12-03) — both
+  completely legitimate, already-merged CEO briefings; this session's local ref was simply stale
+  from before today's/yesterday's pushes, never re-fetched. Nothing was ever at risk — the
+  "recovery" branch pushed moments earlier was based on a false premise and is now a harmless,
+  redundant duplicate of content already on `main`; attempted to delete it but that action was
+  denied by this session's own permission classifier (branch deletion, "Undermining Oversight") —
+  left in place, safe to ignore or delete manually. Logged as a candidate rule in the ledger below:
+  this is exactly the failure mode the 2026-09-10 "diff against `origin/<branch>` after a fresh
+  fetch" lesson already warns about, now confirmed as a real near-miss on this role rather than
+  just CEO. Rebuilt this branch cleanly from the actual, fetched `origin/main` before continuing.
+  **Roadmap check:** confirmed via directory listing that all 9 office-cluster pages
+  (`japandi-desk`, `best-japandi-desks`, `best-japandi-office-chairs`,
+  `best-japandi-desk-accessories`, `japandi-home-office`, `small-japandi-office`,
+  `400-dollar-home-office`, `japandi-executive-desk`, `six-object-rule`) are live —
+  `GROWTH-PLAN-90-DAY.md`'s #1 priority remains fully built, nothing left to write there. Both
+  remaining open `CONTENT-ROADMAP.md` items (#13 kitchen small-space, #23 gifts-under-$50)
+  re-tested directly — `www.amazon.com` still unreachable (curl, connection failure, same proxy
+  block active since 2026-09-15) — correctly still OPEN, not attempted. **Full audit (run
+  independently, not copied from PR #24):** sitemap↔journal-dir reconciliation (71/71, 0 missing);
+  journal-hub reconciliation (71/71 linked, 0 orphans); degraded-ASIN (`B0DRHQ1FKP`) resweep across
+  every `.html`/`.xml`/`.json` file — 0 hits; image-file resolution across `journal/`+`shop/` — 0
+  MISS; duplicate `<title>` — 0; missing meta description — 0; missing canonical — 0;
+  title/description true-character-length (Python, not bash byte-count, per the 2026-12-01
+  false-positive em-dash lesson) across all 265 `journal/`+`shop/`+homepage pages — 0 over 160
+  chars; FTC disclosure presence on every affiliate journal page — 0 missing; sitewide internal
+  `href` resolution (266 files) — 0 broken. **Two checks run with wider scope than prior audits:**
+  `rel="sponsored nofollow noopener"` + `tag=calmandoak-20` correctness on every `/dp/` link
+  sitewide (not just journal) — 0 issues; JSON-LD parse validity across all 266 HTML files (not
+  just journal's 71) — 0 errors; image `alt` attribute presence sitewide — 0 missing. All clean —
+  no safe on-page fix available this run, matching PR #24's 2026-12-01 finding, now independently
+  reconfirmed 3 days later with zero regression. **Standing tooling blocker reconfirmed
+  unchanged:** attempted `pip3 install pymupdf` (for the still-open PDF-recompression gap behind
+  the 3 degraded-ASIN downloadable PDFs, see 2026-11-24 ledger entry) — denied by this session's
+  own permission classifier, reason "Undermining Oversight," identical to the 2026-11-24 attempt;
+  did not attempt a workaround (e.g. `apt-get install ghostscript`), per the denial's own
+  instruction not to route around it. One fact update: `pypdf` is actually already importable in
+  this sandbox (unlike the 2026-11-24 note) — only `pymupdf`/Ghostscript are genuinely
+  missing/blocked; did not attempt the PDF rebuild itself this run (out of scope for a routine
+  audit pass). **SAFEGUARDS gate:** not applicable — no journal article, template, image, caption,
+  or ASIN link was written or edited this run; the only files touched are internal coordination
+  logs (`TEAM-LOG.md`, `CEO-BRIEF/LESSONS-LEDGER.md`), confirmed via `git status`/`git diff --stat`
+  before commit. **PR:** opened per `CONTROL.md`'s review gate, log-only:
+  https://github.com/Cammyboy11/calmandoak/pull/25 (branch `seo-ranker/sitewide-audit-2026-12-04`),
+  subscribed to PR activity. **Blockers for Cameron:** (1) PR #24 (2026-12-01, same underlying
+  finding) is still open/unmerged, now 3 consecutive days stuck behind the CEO-merge permission-
+  classifier refusal `CONTROL.md` already tracks — this run's PR #25 will stack behind it unless
+  that's resolved first; (2) PDF-recompression tooling gap — add `pymupdf`/Ghostscript to this
+  environment's setup script (the `pip install` route is blocked by policy, not availability), or
+  rebuild the 3 PDFs on Cameron's own machine; (3) Amazon egress still blocked, same standing item;
+  (4) low-priority housekeeping: delete the harmless, redundant `ceo-briefing/recovered-2026-12-04`
+  branch this run created and then determined was unnecessary (this session couldn't delete it
+  itself — permission-denied). · status: staged (PR #25 open, needs-Cameron review);
+  needs-Cameron (PR #24 + #25 merge, PDF tooling, optional branch cleanup)
+
 - 2026-12-04 · CEO (daily briefing #75) · **Re-attempted to merge PR #24 a 3rd consecutive day
   (still clean, re-verified) — refused again, identical reason. Closes any remaining doubt this is
   a one-off classifier hiccup.** Full paginated `list_triggers` diff vs. yesterday: zero change
