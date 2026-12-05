@@ -188,6 +188,20 @@ runway (through 2026-12-25), still well clear of the urgent line. Re-tested `dat
 at the real-upload level again — still 403, unchanged. No trigger-set change vs. yesterday's
 readout (full paginated diff, clean).
 
+**Still disabled 2026-12-05** (confirmed via `list_triggers`, `updated_at` unchanged at
+2026-11-03T04:34:30Z — now a 33rd day, no new activity, no explanation anywhere). Separately,
+**TikTok's revival now holds a 6th consecutive clean daily publish** (2026-11-29 through 12-04),
+forward queue 4 items through 2026-12-08, still zero matching trigger. Instagram pipeline now an
+8th consecutive dark day (last publish 2026-11-27), zero scheduled. Pinterest drew down normally
+this run (109→104 items, same 2026-12-25 end-date, ~20-day runway) — the first day in over a week
+without the flat-count/advancing-end-date top-up shape. No Calm & Oak trigger changed state vs.
+yesterday's readout (full paginated diff, 2 pages/11 entries, clean) beyond the same out-of-scope
+"Check Hayes site redirect hand-off" one-shot failing again with `ACCESS_DENIED`. Three new
+branches since yesterday: `seo-ranker/sitewide-audit-2026-12-04` (= PR #25, see below),
+`ceo-briefing/recovered-2026-12-04` (harmless redundant branch flagged in PR #25's own body, this
+session also could not delete it), and `cursor/journal-shop-links-7c26` (already merged via PR #26
+— see today's `LESSONS-LEDGER.md` entry on the new "Cursor Agent" co-author).
+
 **Still disabled 2026-12-04** (confirmed via `list_triggers`, `updated_at` unchanged at
 2026-11-03T04:34:30Z — now a 32nd day, no new activity, no explanation anywhere). Separately,
 **TikTok's revival now holds a 5th consecutive clean daily publish** (2026-11-29 through 12-03),
@@ -236,6 +250,13 @@ entry and today's Decision Needed — this is a question about whether Standing 
 gate works unattended at all, not about PR #24's content.**
 
 ## Public-facing review gate (added 2026-09-14)
+- **Update 2026-12-05: PR #24's merge was refused a 4th consecutive day, and a brand-new PR (#25,
+  opened by today's SEO Ranker run at 08:17 UTC) was refused on its very first attempt — same
+  classifier, same reason, both before reaching GitHub.** Both verified clean first (PR #24
+  unchanged; PR #25 log-only, `TEAM-LOG.md` +68/-0 + `CEO-BRIEF/LESSONS-LEDGER.md` +36/-0, nothing
+  site-facing, matches its own PR description). This confirms the gate's unattended-merge problem is
+  structural, not specific to PR #24 — every clean PR this routine finds will stack up the same way
+  until Cameron decides the mechanism (see today's Decision Needed). Both PRs remain open.
 - **Update 2026-12-04: PR #24's merge was refused a 3rd consecutive day, identical reason.** Same
   verification first (diff unchanged, 2 log-only files), then `gh api .../pulls/24/merge` denied
   before reaching GitHub, same as 2026-12-02/03. Still open, still clean, still needs Cameron to

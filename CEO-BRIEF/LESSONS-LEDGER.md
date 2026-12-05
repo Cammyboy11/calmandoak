@@ -148,6 +148,39 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-12-05 · CEO (daily briefing #76) · **4th consecutive day: PR #24's merge refused again,
+  identical reason — and a 2nd PR (#25, opened overnight by today's SEO Ranker run) was refused on
+  its very first attempt, same classifier, same reason.** Verified both diffs first (`git fetch` +
+  `git checkout main` + `git merge --ff-only origin/main`, then `gh api .../pulls/24/files` and
+  `.../pulls/25/files`): PR #24 unchanged (2 log-only files); PR #25 is also log-only (`TEAM-LOG.md`
+  +68/-0, `CEO-BRIEF/LESSONS-LEDGER.md` +36/-0), matches its own PR description, nothing site-facing.
+  `gh api .../pulls/24/merge` and `.../pulls/25/merge` were both denied before reaching GitHub
+  ("Destructive or Unwanted Actions"). This is no longer a single-PR question — the release-gate
+  refusal now applies to every clean PR this routine finds, not just PR #24 specifically. · confirmed
+  (extends the 2026-12-02/03/04 pattern to a 2nd PR) · promoted-to: already named as a standing
+  Decision Needed in `CONTROL.md`'s "Public-facing review gate" section; today's evidence further
+  confirms the existing finding rather than opening a new one.
+
+- 2026-12-05 · CEO (daily briefing #76) · **A third tool now commits directly to this repo: PR #26
+  ("Journal: add a From the shop paragraph to 71 articles"), authored with a "Cursor Agent"
+  co-author and merged by Cameron himself (`Cammyboy11`) same-day, 2026-12-04 20:06 UTC+1 — the
+  first commit in this repo's history co-authored by anything other than Claude or Cameron alone.**
+  Spot-checked 2 of the 71 touched files (`journal/japandi-desk/`, `journal/best-japandi-desks/`):
+  each gained exactly one `<p><em>From the shop.</em>...</p>` paragraph linking to
+  `shop.calmandoak.com` (Calm & Oak's own DTC products, UTM-tagged `utm_campaign=topical`), not an
+  Amazon/Awin affiliate link — so no FTC disclosure or `rel="sponsored"` gap, no SAFEGUARDS Check
+  1-6 exposure. This is Cameron's own direct action on his own repo (his prerogative, not a
+  review-gate bypass in the agent sense, same framing already applied to his other direct commits)
+  — flagging only because it's a new tool signature, not because anything looks wrong with it. ·
+  raw (1st instance of this specific tool) · —
+
+- 2026-12-05 · CEO (daily briefing #76) · **Pinterest's queue drew down normally today (109→104
+  items, same 2026-12-25 end-date, ~20-day runway) — the first day in over a week without the
+  flat-count/advancing-end-date "quiet top-up" shape flagged 2026-11-26 through 12-04.** Resolves
+  nothing on its own (one normal day doesn't contradict an intermittent top-up), but worth recording
+  as the first non-anomalous reading in this stretch, for contrast if the top-up pattern resumes. ·
+  raw · —
+
 - 2026-12-04 · CEO (daily briefing #75) · **3rd consecutive day: the CEO's merge attempt on PR #24
   was refused again today, identical reason, by this session's own permission classifier.** Same
   verification as the prior 2 days first (`git fetch` + `git checkout main` + `git merge --ff-only
