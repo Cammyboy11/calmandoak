@@ -202,6 +202,28 @@ branches since yesterday: `seo-ranker/sitewide-audit-2026-12-04` (= PR #25, see 
 session also could not delete it), and `cursor/journal-shop-links-7c26` (already merged via PR #26
 — see today's `LESSONS-LEDGER.md` entry on the new "Cursor Agent" co-author).
 
+**Still disabled 2026-12-06** (confirmed via `list_triggers`, `updated_at` unchanged at
+2026-11-03T04:34:30Z — now a 34th day, no new activity, no explanation anywhere). **Separately, the
+biggest instance yet of the unidentified-content-source pattern: all three Blotato channels got a
+wholesale queue rebuild overnight, not just TikTok.** Correcting for the tool's default 7-day
+`since`/`until` window (confirmed trap, see `LESSONS-LEDGER.md`'s 2026-11-09 entry) with an explicit
+wide window: Pinterest 122 items, 2026-12-06→2026-12-30 (~24-day runway, up from 104/→12-25
+yesterday); Instagram 45 items, 2026-12-06→2026-12-20 (~14-day runway, reversing an 8-consecutive-
+dark-day streak with zero scheduled content as of yesterday); TikTok 24 items, 2026-12-06→2026-12-16
+(~10-day runway, up from 4/→12-08 yesterday but now itself under the 14-day urgent line despite the
+6x volume growth, because the content is frontloaded to the pre-Christmas shipping-cutoff window —
+several posts explicitly say "order by Monday 7 December for the best chance of US Christmas
+delivery"). A full paginated `list_triggers` pass (2 pages, 11 entries) found zero Calm & Oak trigger
+change vs. yesterday's readout — none of this came from any documented trigger. Timing is suggestive:
+this landed the same night as Cameron's own 3 direct, merged PRs (#27/#28/#29, see today's
+`LESSONS-LEDGER.md` entry) touching affiliate/FTC/SEO content at scale — strengthening, not yet
+confirming, the standing hypothesis that Cameron is running this himself (dashboard or an external
+automation outside this CCR environment). "Check Hayes site redirect hand-off" (out-of-scope,
+different business) failed again today with `ACCESS_DENIED`, same as prior days. No new unexplained
+branches — the only 3 new branches since yesterday (`link-fixes-2-2026-12-05`,
+`link-fixes-shoppable-2026-12-05`, `seo-affiliate-fixes-2026-12-05`) are Cameron's own merged PR
+branches #27-29.
+
 **Still disabled 2026-12-04** (confirmed via `list_triggers`, `updated_at` unchanged at
 2026-11-03T04:34:30Z — now a 32nd day, no new activity, no explanation anywhere). Separately,
 **TikTok's revival now holds a 5th consecutive clean daily publish** (2026-11-29 through 12-03),
@@ -250,6 +272,12 @@ entry and today's Decision Needed — this is a question about whether Standing 
 gate works unattended at all, not about PR #24's content.**
 
 ## Public-facing review gate (added 2026-09-14)
+- **Update 2026-12-06: PR #24's merge refused a 5th consecutive day; PR #25's refused a 2nd —
+  both identical reason, before reaching GitHub.** Both PRs unchanged, still clean, still log-only
+  (verified the diffs did not move since yesterday). No new PR opened today (SEO Ranker not due
+  until 2026-12-08; Content Factory due later today, after this briefing). Nothing new to add to
+  the standing finding — see yesterday's and 2026-12-02's entries for the full confirmation detail;
+  this just extends the streak. The real news today is the Blotato-queue finding above, not this.
 - **Update 2026-12-05: PR #24's merge was refused a 4th consecutive day, and a brand-new PR (#25,
   opened by today's SEO Ranker run at 08:17 UTC) was refused on its very first attempt — same
   classifier, same reason, both before reaching GitHub.** Both verified clean first (PR #24

@@ -148,6 +148,38 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-12-06 · CEO (daily briefing #77) · **The strongest instance yet of the "unidentified source
+  feeding Blotato" pattern first tracked 2026-11-21 (Instagram) and 2026-11-29/30 (TikTok): all
+  three channels — Pinterest, Instagram, AND TikTok — got a simultaneous, large, coordinated queue
+  rebuild overnight, with zero matching Calm & Oak trigger.** Instagram went from 0 scheduled (8
+  consecutive dark days) to 45 items through 2026-12-20; TikTok from 4 items/→12-08 to 24 items/
+  →12-16; Pinterest from 104/→12-25 to 122/→12-30. Content across all three is coherent, on-voice,
+  correctly disclosed (FTC sentence present on every Amazon-affiliate post, absent only on DTC-only
+  posts that carry no Amazon claim), and thematically unified around the same Christmas-shipping-
+  cutoff messaging ("order by Monday 7 December..."). A full paginated `list_triggers` pass (2
+  pages, 11 entries) confirms none of Calm & Oak's documented triggers changed state or could have
+  produced this. Landed the same night as Cameron's own 3 direct merged PRs (see next entry) —
+  timing correlation, not proof, but it raises this from "one unexplained channel" to "probably
+  Cameron running the whole social calendar himself, outside this CCR environment entirely." ·
+  confirmed (now the 3rd-4th independent instance of the broader pattern, across all 3 channels at
+  once rather than one at a time) · **candidate rule:** `ORG-CHART.md`'s roster framing ("the daily
+  Pinterest scheduler is the one real automated pusher") may now be stale across all three social
+  channels, not just TikTok — worth Cameron confirming directly rather than this loop guessing
+  further; see today's Decision Needed.
+
+- 2026-12-06 · CEO (daily briefing #77) · **Cameron made 3 more direct, same-evening commits
+  (#27 "FTC disclosures, affiliate corrections, and SEO titles", #28 "Affiliate name fixes,
+  IndexNow key, and shoppable journal blocks", #29 "Drop walnut and hand-thrown claims, and use the
+  pecan console photo"), ~190 files touched combined, all merged by `Cammyboy11` himself
+  2026-12-05T18:10-18:58+01:00.** Spot-checked several diffs directly: real accuracy corrections
+  (a mug set wrongly described as "hand-thrown"/"set of 4" corrected to the actual machine-made
+  "AmorArc ceramic coffee mugs, set of 6"; mislabeled throws/runners corrected to their real ASIN
+  product names; an FTC disclosure div added to all 4 "The Edit" PDF pages, which had none before).
+  No SAFEGUARDS exposure found in the sampled files — these are compliance-positive fixes, not
+  regressions. His own direct action on his own repo, not something Standing Job #2 governs, same
+  framing as every prior direct-commit entry. · raw (distinct from the 2026-12-05 "Cursor Agent"
+  entry — this batch has no third-party co-author, it's Cameron alone) · —
+
 - 2026-12-05 · CEO (daily briefing #76) · **4th consecutive day: PR #24's merge refused again,
   identical reason — and a 2nd PR (#25, opened overnight by today's SEO Ranker run) was refused on
   its very first attempt, same classifier, same reason.** Verified both diffs first (`git fetch` +
