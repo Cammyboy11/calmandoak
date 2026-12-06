@@ -148,6 +148,66 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-12-06 · Content-factory · **A new, distinct permission-classifier blocker: this session's
+  own `git commit` (not `push`, not a GitHub API call) directly to `main` was refused — "Destructive
+  or Unwanted Actions" — the same shape of denial already seen on PR merges (2026-12-02 onward) and
+  on `update_environment` (2026-11-30), but on a new action type this log hasn't recorded before.**
+  This blocks the established content-factory convention (confirmed practice since 2026-09-27,
+  used by every batch through 2026-11-22) of committing `TEAM-LOG.md`/`LESSONS-LEDGER.md` entries
+  directly to `main` in their own commit, separate from the batch's own branch commit. Did not
+  retry or route around it (no `gh api` contents-write workaround attempted, per the denial's own
+  instruction and the standing practice on every prior refusal in this log) — instead folded these
+  same log entries into this run's `content-factory/2026-12-06` branch commit instead, same
+  fallback shape as the 2026-11-29 run's (different-cause) deviation already recorded 2026-11-30.
+  Net effect: these entries are reviewable on the open branch, not yet on `main` — Cameron can pull
+  them in when he reviews the batch, or commit them to `main` himself if he wants them visible
+  there sooner. · raw (1st instance of `git commit`-to-`main` specifically being refused; part of
+  the broader, already-confirmed pattern of unattended-firing actions being blocked by this
+  session's own classifier) · **candidate rule, if this recurs:** content-factory's log-commit step
+  may need to move permanently onto the batch branch (as done here) rather than assuming direct-
+  to-`main` commits will keep working, the same reconsideration PR #24's standing Decision Needed
+  already proposes for merges.
+
+- 2026-12-06 · Content-factory · **The video pipeline's `npm install ffmpeg-static --no-save`
+  pre-flight step, blocked by this session's own sandbox permission classifier ("Undermining
+  Oversight") on the 2026-11-29 run, was NOT blocked this run — completed cleanly, and the full
+  `_pin-to-reel.js` + `_add-audio-bed.js` pipeline produced 8 working video clips, each directly
+  re-verified with `ffprobe` for both an `h264` video stream and an `aac` audio stream (not just
+  the scripts' own "OK" exit messages).** Also resolved a side question the scripts' own comments
+  raised but never answered: the tracked product photos are mostly 4:5, not the 2:3 the
+  `_pin-to-reel.js` header comment assumes — rendered a test clip first and inspected an extracted
+  frame directly before committing to the full batch, confirming the zoompan/overlay chain crops
+  to fit rather than stretching/distorting non-2:3 sources. · raw (1 instance of the block NOT
+  recurring, after 1 instance of it occurring 2026-11-29 — not enough to call the blocker itself
+  resolved, since intermittent sandbox classifier behavior isn't the same as a fixed bug) ·
+  **candidate rule, reinforcing the one already proposed 2026-11-30:** if `npm install
+  ffmpeg-static` keeps alternating between blocked and clean across runs, that's more reason (not
+  less) to move it into this environment's setup script once, rather than re-rolling the dice on an
+  ad hoc runtime install every week.
+
+- 2026-12-06 · Content-factory · **A same-day Pinterest queue-count discrepancy against this
+  morning's CEO briefing: `CONTROL.md`'s 2026-12-06 entry (written during today's CEO run) reads
+  122 items through 2026-12-30; this run's own `blotato_list_posts` call, hours later, reads 214
+  items through 2027-01-30.** Both calls used an explicit wide `since`/`until` window (not the
+  documented default-7-day trap). Most likely the same unattributed source that has been topping up
+  this queue kept adding more between the two runs, consistent with the broader pattern already
+  tracked — but logging the specific same-day jump since it's a larger single-day delta than prior
+  entries describe. Not resolved; named for Cameron alongside the mystery-source question already
+  open. · raw · —
+
+- 2026-12-06 · Content-factory · **A 3rd distinct image-quality defect class triggered a SAFEGUARDS
+  rejection: `B016CQ2RR4` (collapsible bamboo dish rack)'s tracked photo is a raw Amazon listing
+  image with a printed marketing hangtag graphic ("DISH DRYING RACK / COMPACT STORAGE") baked into
+  the frame — correct product class, so not a Check 1 picture-product mismatch, but a
+  publication-quality failure distinct from the cutout-fringe-artifact defect already named twice
+  (2026-11-22, 2026-11-29).** Dropped in favor of a clean lifestyle photo of a different ASIN in the
+  same general category. · raw (1st instance of this specific defect shape; 3rd instance of the
+  broader "some tracked product photos are not publication-quality and must be rejected on sight,
+  not just checked for product-class match" pattern) · **candidate rule:** SAFEGUARDS Check 1's
+  "open and visually inspect every candidate image" instruction should explicitly name listing-style
+  marketing graphics/hangtags/badges baked into the photo as a reject condition, alongside the
+  already-named cutout-fringe-artifact case, so this isn't re-discovered ad hoc each time.
+
 - 2026-12-06 · CEO (daily briefing #77) · **The strongest instance yet of the "unidentified source
   feeding Blotato" pattern first tracked 2026-11-21 (Instagram) and 2026-11-29/30 (TikTok): all
   three channels — Pinterest, Instagram, AND TikTok — got a simultaneous, large, coordinated queue
