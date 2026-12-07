@@ -272,6 +272,17 @@ entry and today's Decision Needed — this is a question about whether Standing 
 gate works unattended at all, not about PR #24's content.**
 
 ## Public-facing review gate (added 2026-09-14)
+- **Update 2026-12-07: PR #24's merge refused a 6th consecutive day; PR #25's refused a 3rd — both
+  unchanged, still clean, still log-only. New this run: the same classifier blocked a 3rd distinct
+  action type — Content Factory's routine direct-to-`main` log-commit (established practice since
+  2026-09-27) was refused on its 2026-12-06 run, found while this session reviewed that branch.**
+  Separately, attempted to schedule Content Factory's clean 8/8-SAFEGUARDS-pass TikTok batch via
+  the Blotato connector per Standing Job #2 — the presigned-URL step succeeded (as always) but the
+  real upload `PUT` to `database.blotato.io` was refused, 403, unchanged since 2026-12-03 — a
+  separate, already-documented network block, not the permission classifier. See today's
+  `CEO-BRIEF/LESSONS-LEDGER.md` entry and Decision Needed #2 — three blocked action types (PR
+  merge, `update_environment`, direct-to-main commit) now read as one structural scope question,
+  not three independent incidents.
 - **Update 2026-12-06: PR #24's merge refused a 5th consecutive day; PR #25's refused a 2nd —
   both identical reason, before reaching GitHub.** Both PRs unchanged, still clean, still log-only
   (verified the diffs did not move since yesterday). No new PR opened today (SEO Ranker not due

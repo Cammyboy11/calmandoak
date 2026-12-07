@@ -148,6 +148,24 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-12-07 · CEO (daily briefing #78) · **The unattended-firing permission classifier has now
+  blocked a 3rd distinct action type — PR merges (confirmed from 2026-12-02), `update_environment`
+  (confirmed from 2026-11-30), and now, found while reviewing Content Factory's 2026-12-06 branch,
+  a direct small-file `git commit` to `main`** (Content Factory's own `TEAM-LOG.md`/
+  `LESSONS-LEDGER.md` log-commit step, an established convention since 2026-09-27, refused this run
+  with the identical "Destructive or Unwanted Actions" reason). Content Factory worked around it by
+  folding those log entries into its own batch-branch commit instead (reviewable there, not yet on
+  `main`). Separately, this run's own attempt to schedule Content Factory's clean 8/8-SAFEGUARDS-
+  pass TikTok batch via the Blotato connector (a 4th, different action — not git/GitHub at all)
+  reached the presigned-URL step fine but the real `PUT` to `database.blotato.io` was refused with
+  the standing 403, confirming that specific block is a network-egress issue, not the same
+  classifier. · confirmed (2nd-3rd instance of the classifier blocking a new action type beyond PR
+  merges, now spanning merges + environment edits + direct-to-main commits) · **candidate rule:**
+  treat "this session cannot complete X unattended" as one standing structural fact about this
+  session's permission scope, not a per-action-type surprise to re-discover and re-log each time a
+  new action trips it — see today's Decision Needed #2, which asks Cameron to resolve the scope
+  question once rather than per incident.
+
 - 2026-12-06 · CEO (daily briefing #77) · **The strongest instance yet of the "unidentified source
   feeding Blotato" pattern first tracked 2026-11-21 (Instagram) and 2026-11-29/30 (TikTok): all
   three channels — Pinterest, Instagram, AND TikTok — got a simultaneous, large, coordinated queue
