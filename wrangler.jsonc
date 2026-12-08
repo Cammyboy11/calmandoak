@@ -5,10 +5,16 @@
   "observability": {
     "enabled": true
   },
+  "main": "worker.js",
   "assets": {
     "directory": ".",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/go/*"]
   },
+  "d1_databases": [
+    { "binding": "GO_DB", "database_name": "tc-go-clicks", "database_id": "a5a9f229-d04f-4a2e-93bd-3e855b6495cd" }
+  ],
   "compatibility_flags": [
     "nodejs_compat"
   ]

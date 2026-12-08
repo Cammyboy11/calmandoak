@@ -90,3 +90,7 @@ assets/the-edit/issue-01-winter.html
 assets/the-edit/issue-02-spring.html
 assets/the-edit/issue-03-summer.html
 assets/the-edit/issue-04-autumn.html
+
+# Worker source + redirect map (bundled into the Worker, not served as assets)
+worker.js
+go-map.json
