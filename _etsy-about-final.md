@@ -77,7 +77,7 @@ message me. I read everything.
 ```
 Calm & Oak is a small studio in the US making Japandi wall prints —
 sumi-e ink, botanical line, minimalist landscape, Japanese calligraphy,
-tonal study, and wabi-sabi still life. Thirty prints across six series.
+tonal study, and wabi-sabi still life. Forty-one prints across six series.
 
 Each piece is hand-illustrated and produced on 250 gsm museum-quality
 matte paper — acid-free, FSC-certified, warm off-white. Printed in the
