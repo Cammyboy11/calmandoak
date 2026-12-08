@@ -10,6 +10,45 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-12-08 · SEO-RANKER · **Full sitewide audit — clean, no site fix to ship; office cluster and
+  both open content-roadmap items unchanged from prior runs.** Read `CONTROL.md` first (`PAUSE:
+  false`; re-read the 2026-09-14 review-gate section — still applies, PR not direct-to-main). Read
+  `CEO-BRIEF/LESSONS-LEDGER.md` in full for prior-mistake context; checked for a stale
+  `.git/index.lock` before touching anything — none present. Session started detached-HEAD 3 commits
+  behind `origin/main` (merged PR #30, the AWIN/Amazon affiliate-link-tracking worker); resolved with
+  `git checkout main`, already up to date with `origin/main`, no force/reset needed. **Roadmap
+  check:** GROWTH-PLAN's #1 priority, the office cluster, is fully built — 8 live articles confirmed
+  via directory listing (`japandi-home-office`, `japandi-desk`, `small-japandi-office`,
+  `best-japandi-desks`, `best-japandi-office-chairs`, `best-japandi-desk-accessories`,
+  `400-dollar-home-office`, `japandi-executive-desk`) — nothing left to write there. Both remaining
+  open `CONTENT-ROADMAP.md` items (#13 small-kitchen, #23 gifts-under-$50) re-tested against
+  `www.amazon.com` directly this run — still an outright agent-proxy refusal (403, "no rule or
+  network setting allows this host"), unchanged since 2026-09-15 — no new article written, since
+  that would mean inventing unverified prices/ASINs against the roadmap's own guardrail. **Full site
+  audit (safe-fix sweep):** sitewide degraded-ASIN (`B0DRHQ1FKP`) resweep across every `.html` file
+  — 0 hits; image-resolution check (`/assets/img/` refs across `journal/`+`shop/`) — 0 MISS;
+  journal-hub reconciliation (71 journal dirs, all 71 linked from `journal/index.html`; filter-chip
+  counts 14/28/13/8/8 recomputed directly from `data-category` markup, all match exactly) — clean;
+  `sitemap.xml` vs. disk (71 journal entries match 71 live dirs, 0 orphans either direction) —
+  consistent; sitewide internal-link resolution across `journal/`+`shop/` — 0 broken, after correctly
+  excluding the `/go/awin/*` worker-routed redirects (handled by `worker.js`+`go-map.json`, not
+  static files — cross-checked all 9 distinct AWIN slugs in use against `go-map.json`'s keys, 0
+  missing); FTC disclosure presence across every page carrying a real Amazon/AWIN link — 0 gaps (5
+  pages initially flagged — `shop/living-room/`, `shop/dining/`, `shop/home-textiles/`,
+  `shop/home-goods/`, `shop/wallpaper/` — turned out to be a false positive from the site's own
+  click-tracking `<script data-co-go-beacon>` boilerplate, present on every page, whose embedded JS
+  regex literally contains the substrings "amazon." and "/shop/calmandoak"; none of the 5 actually
+  carry a real product link, confirmed on manual check — logged as a tooling gotcha to
+  `LESSONS-LEDGER.md` below). Did not re-test `database.blotato.io`/`calmandoak.com` reachability —
+  not this role's surface; already tracked daily in the CEO's briefing. **No site content changed
+  this run** — nothing to ship. **PR:** https://github.com/Cammyboy11/calmandoak/pull/31 (branch
+  `seo-ranker/audit-log-2026-12-08`, log-only — `TEAM-LOG.md` + `CEO-BRIEF/LESSONS-LEDGER.md` only,
+  staged only those 2 touched files, no blanket `git add`, subscribed to PR activity). **SAFEGUARDS
+  gate:** N/A this run — no article written or edited, nothing to run the 5-check verification block
+  against. **Needs-Cameron:** nothing new from this run; standing items (PR #24/#25 merge-refusal,
+  `www.amazon.com`/`database.blotato.io` egress, seat-counter) unchanged, already tracked in today's
+  CEO briefing. · staged (PR #31 open, needs-Cameron review — log-only, nothing site-facing)
+
 - 2026-12-08 · CEO (daily briefing #79) · **Quiet, in-cadence day — every open item unchanged from
   yesterday, just one day further along.** Re-verified PR #24 (7th day) and PR #25 (4th day) still
   clean/log-only; re-attempted both merges, refused again, identical classifier reason. Re-tested
