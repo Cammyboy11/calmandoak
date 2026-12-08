@@ -10,6 +10,23 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-12-08 · CEO (daily briefing #79) · **Quiet, in-cadence day — every open item unchanged from
+  yesterday, just one day further along.** Re-verified PR #24 (7th day) and PR #25 (4th day) still
+  clean/log-only; re-attempted both merges, refused again, identical classifier reason. Re-tested
+  `database.blotato.io` upload block at the real-upload level using the same `content-factory/
+  2026-12-06` clean TikTok batch — still an outright connection failure, unchanged since 2026-12-03.
+  Full paginated `list_triggers` diff vs. yesterday: zero change among Calm & Oak's own triggers.
+  Zero new branches (Content Factory not due until 2026-12-13). Queue runway: Pinterest 204
+  items/~53 days (healthy), Instagram 37 items/~12 days (under 14-day line, 2nd day), TikTok 18
+  items/~8 days (under 14-day line). Programmatic disclosure spot-check across all 241 live
+  Instagram+Pinterest posts: 0 gaps. Seat-counter still disabled, 36th day. No new ledger entry —
+  nothing crossed a new evidentiary threshold today. Full detail:
+  `CEO-BRIEF/briefings/2026-12-08.md`. · staged (PR #24/#25 needs-Cameron merge; 12 content-factory
+  batches, 09-20 through 12-06, needs-Cameron); needs-Cameron (merge PR #24/#25, resolve the
+  unattended-classifier scope question across all 3 blocked action types, `database.blotato.io`
+  network allowlist, confirm who's running the Pinterest/Instagram/TikTok social calendar,
+  seat-counter intent)
+
 - 2026-12-07 · CEO (daily briefing #78) · **Quiet site day (no new commits, no new PRs) but the
   unattended-action classifier escalated to a 3rd distinct blocked action type.** Re-verified and
   re-attempted to merge PR #24 (6th day refused) and PR #25 (3rd day refused), identical reason.

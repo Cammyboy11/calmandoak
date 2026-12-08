@@ -188,6 +188,16 @@ runway (through 2026-12-25), still well clear of the urgent line. Re-tested `dat
 at the real-upload level again — still 403, unchanged. No trigger-set change vs. yesterday's
 readout (full paginated diff, clean).
 
+**Still disabled 2026-12-08** (confirmed via `list_triggers`, `updated_at` unchanged at
+2026-11-03T04:34:30Z — now a 36th day, no new activity, no explanation anywhere). A quiet,
+in-cadence day otherwise: zero trigger-set change vs. yesterday (full paginated diff, 2 pages/11
+entries, clean), zero new branches (45, unchanged), PR #24/#25 re-verified clean and refused again
+on merge (7th/4th consecutive day). Queue runway drew down normally on all three channels —
+Pinterest 204 items/~53 days, Instagram 37 items/~12 days (still under the 14-day line, 2nd day),
+TikTok 18 items/~8 days (still under the 14-day line) — same end dates as yesterday, no new
+mystery jump. Re-tested `database.blotato.io` PUT at the real-upload level again — still an
+outright connection failure, unchanged since 2026-12-03.
+
 **Still disabled 2026-12-05** (confirmed via `list_triggers`, `updated_at` unchanged at
 2026-11-03T04:34:30Z — now a 33rd day, no new activity, no explanation anywhere). Separately,
 **TikTok's revival now holds a 6th consecutive clean daily publish** (2026-11-29 through 12-04),
@@ -272,6 +282,12 @@ entry and today's Decision Needed — this is a question about whether Standing 
 gate works unattended at all, not about PR #24's content.**
 
 ## Public-facing review gate (added 2026-09-14)
+- **Update 2026-12-08: PR #24's merge refused a 7th consecutive day; PR #25's refused a 4th — both
+  re-verified clean and unchanged first (same 2-file, log-only diffs as every prior day), then
+  refused by the identical classifier reason before reaching GitHub.** No new PR opened today (SEO
+  Ranker fires later today, 08:09 UTC, after this briefing; Content Factory not due until
+  2026-12-13). Nothing new beyond extending both streaks — see today's Decision Needed #2 for the
+  standing, still-unresolved scope question.
 - **Update 2026-12-07: PR #24's merge refused a 6th consecutive day; PR #25's refused a 3rd — both
   unchanged, still clean, still log-only. New this run: the same classifier blocked a 3rd distinct
   action type — Content Factory's routine direct-to-`main` log-commit (established practice since
