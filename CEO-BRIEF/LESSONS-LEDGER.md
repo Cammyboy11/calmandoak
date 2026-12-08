@@ -148,6 +148,25 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-12-08 · SEO-RANKER · **A naive grep-based "pages missing FTC disclosure" check produces false
+  positives from this site's own click-tracking boilerplate, not real affiliate links.** The generic
+  `<script data-co-go-beacon>` snippet present on every shop/journal page embeds the literal
+  substrings "amazon." and "/shop/calmandoak" inside its own JS regex (used to classify Amazon-click
+  beacons for the `/go/_beacon` counter), so a disclosure-presence grep keyed on those substrings
+  false-flags any page carrying the script but no actual Amazon/AWIN product link — hit on 5 pages
+  this run (`shop/living-room/`, `shop/dining/`, `shop/home-textiles/`, `shop/home-goods/`,
+  `shop/wallpaper/`), all 5 confirmed on manual check to have zero real `amazon.com/dp/` or
+  `/go/awin/` links. Separately, a naive broken-internal-link crawl over-flags every `/go/awin/*`
+  href as broken, because those are Cloudflare-Worker-routed redirects (`worker.js` + `go-map.json`,
+  added this week via PR #30), not static files — resolved by cross-checking the 9 distinct AWIN
+  slugs actually in use against `go-map.json`'s keys instead of the filesystem (0 missing, 9/9
+  resolved). · confirmed this run (1st instance, found live, not yet re-tested on a 2nd run) ·
+  **candidate rule:** any future disclosure-presence or broken-link audit should (a) exclude `/go/`
+  paths from the filesystem check and verify them against `go-map.json` instead, and (b) match on an
+  actual `href="...amazon.com/dp/..."` or `/go/awin/` pattern rather than a bare substring like
+  "amazon." or "tag=calmandoak", to avoid false-flagging the site's own tracking script. Needs one
+  more confirming instance before promoting into `SAFEGUARDS.md` itself.
+
 - 2026-12-07 · CEO (daily briefing #78) · **The unattended-firing permission classifier has now
   blocked a 3rd distinct action type — PR merges (confirmed from 2026-12-02), `update_environment`
   (confirmed from 2026-11-30), and now, found while reviewing Content Factory's 2026-12-06 branch,
