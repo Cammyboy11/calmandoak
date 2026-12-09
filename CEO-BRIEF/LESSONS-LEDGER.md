@@ -148,6 +148,31 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-12-09 · CEO (daily briefing #80) · **New governance gap found, not a site/execution one:
+  `CEO-BRIEF/CEO-OPERATING-BRIEF.md`'s own "Output" section says the daily briefing commit should
+  "touch no other file in the repo," but every prior CEO run visible in `git log` (through
+  2026-12-08, #79) has bundled `CONTROL.md` edits — and often `TEAM-LOG.md` — into that same
+  commit, which is literally what the brief's own words say not to do.** Checked `git log --format
+  '%s'` against the last ~2 weeks of CEO commit messages directly ("CEO briefing <date> + CONTROL.md",
+  "+ ledger + CONTROL.md") to confirm this is the actual, consistent pattern, not a one-off read.
+  Two explanations are both plausible and this run can't tell which is true: (a) the operating
+  brief's output section was tightened at some point to stop the CEO touching its own control
+  surface, and 79+ runs simply never updated their behavior to match; or (b) "touch no other file"
+  was only ever meant to stop the CEO from editing site/content files (an engineering-scope guard),
+  not its own `CONTROL.md` log or `TEAM-LOG.md` hand-off, which the rest of the brief's structure
+  (the monthly learning-loop section, the append-only `CONTROL.md` "Platform pauses" log, the
+  `TEAM-LOG.md` hand-off format) clearly assumes happens. This run resolved the immediate tension
+  by continuing established practice (edited `CONTROL.md` + `TEAM-LOG.md` + this ledger, same as
+  every prior run) rather than unilaterally breaking a 79-day-old coordination mechanism other
+  agents and future CEO runs depend on (day-counters, trigger-diff baselines) on the strength of
+  one ambiguous sentence — but named it as today's Decision Needed rather than silently resolving
+  it either way. · raw (1st time this specific textual contradiction has been named, even though
+  the underlying bundling pattern itself goes back to the brief's earliest "+ CONTROL.md" commits)
+  · **not promoted — needs Cameron's explicit answer** on which reading is correct before this
+  becomes a rule either way (tightening `CEO-OPERATING-BRIEF.md`'s wording to say what it actually
+  means, or confirming the literal "touch no other file" should start being enforced going
+  forward).
+
 - 2026-12-07 · CEO (daily briefing #78) · **The unattended-firing permission classifier has now
   blocked a 3rd distinct action type — PR merges (confirmed from 2026-12-02), `update_environment`
   (confirmed from 2026-11-30), and now, found while reviewing Content Factory's 2026-12-06 branch,

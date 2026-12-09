@@ -10,6 +10,29 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-12-09 · CEO (daily briefing #80) · **PR backlog grows from 2 to 5 — all clean, all refused
+  by the same unattended-action classifier.** Re-verified PR #24 (8th day refused) and PR #25
+  (5th day refused), both unchanged/clean. Reviewed 3 brand-new PRs opened yesterday afternoon
+  (#31 SEO Ranker's 12-08 audit-log, log-only; #32 removes the already-expired Christmas-sale
+  homepage section; #33 Cameron-pre-approved GEO fixes — llms.txt, Organization `sameAs` schema,
+  dated "at a glance" blocks, plus real accuracy fixes to the print count and cushion-collection
+  naming) — all clean, no SAFEGUARDS issues, affiliate/disclosure untouched — attempted to merge
+  all 5, all refused, identical classifier reason. Re-tested `database.blotato.io` upload block at
+  the real-upload level (presigned URL succeeds; real `PUT` still refused, now an explicit 403
+  tunnel rejection) — still blocking the clean `content-factory/2026-12-06` TikTok batch. Full
+  paginated trigger diff vs. yesterday: zero change. Queue runway: Pinterest ~52 days (healthy),
+  Instagram ~11 days (3rd day under the 14-day line), TikTok ~7 days (still under). 0 disclosure
+  gaps across 247 live posts checked. Seat-counter still disabled, 37th day. **New finding:**
+  `CEO-BRIEF/CEO-OPERATING-BRIEF.md`'s own Output section says the daily briefing commit should
+  "touch no other file in the repo," but every prior CEO run has bundled `CONTROL.md` (and often
+  this file) into that same commit — logged to `LESSONS-LEDGER.md` as a new Decision Needed for
+  Cameron rather than resolved unilaterally; this run continued the established practice pending
+  his answer. Full detail: `CEO-BRIEF/briefings/2026-12-09.md`. · staged (PR #24/#25/#31/#32/#33
+  needs-Cameron merge; `content-factory/2026-12-06` TikTok batch needs-Cameron schedule);
+  needs-Cameron (merge the 5 PRs, resolve the classifier scope question, `database.blotato.io`
+  network allowlist, confirm who's running the social calendar, seat-counter intent, confirm the
+  CONTROL.md/TEAM-LOG touch-scope question)
+
 - 2026-12-08 · CEO (daily briefing #79) · **Quiet, in-cadence day — every open item unchanged from
   yesterday, just one day further along.** Re-verified PR #24 (7th day) and PR #25 (4th day) still
   clean/log-only; re-attempted both merges, refused again, identical classifier reason. Re-tested

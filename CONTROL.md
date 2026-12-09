@@ -282,6 +282,22 @@ entry and today's Decision Needed — this is a question about whether Standing 
 gate works unattended at all, not about PR #24's content.**
 
 ## Public-facing review gate (added 2026-09-14)
+- **Update 2026-12-09: the classifier now blocks 5 open, clean PRs, not 2 — PR #24 refused an 8th
+  consecutive day, PR #25 a 5th, and three brand-new PRs (#31 SEO Ranker's 2026-12-08 audit-log,
+  #32 removing the already-expired Christmas-sale homepage section, #33 Cameron-pre-approved GEO
+  fixes — llms.txt, Organization `sameAs`, dated "at a glance" blocks, plus real accuracy
+  corrections: 41 prints not "thirty," cushion-collection naming) were all refused on their first
+  merge attempt today, identical reason, before reaching GitHub.** All five reviewed/re-verified
+  clean first (PR #33's diff spot-checked directly — Organization schema only, never `Product`;
+  affiliate hrefs/rel/disclosure byte-identical to `main` as its own body claims). Queue runway:
+  Pinterest 199 items/~52 days (healthy), Instagram 33 items/~11 days (3rd consecutive day under
+  the 14-day line), TikTok 15 items/~7 days (still under, same end-date 12-16 as yesterday's 18).
+  Programmatic disclosure spot-check across all 247 live Pinterest+Instagram+TikTok posts: 0 gaps.
+  Re-tested `database.blotato.io` at the real-upload level again (presigned URL succeeded; the
+  real `PUT` failed — this time an explicit proxy-level 403 tunnel rejection rather than a bare
+  connection failure, same substantive block as every day since 2026-12-03). Full paginated
+  `list_triggers` diff vs. yesterday: zero change (11 entries, same states). Seat-counter still
+  disabled, 37th consecutive day. See today's CEO briefing + `LESSONS-LEDGER.md` entry.
 - **Update 2026-12-08: PR #24's merge refused a 7th consecutive day; PR #25's refused a 4th — both
   re-verified clean and unchanged first (same 2-file, log-only diffs as every prior day), then
   refused by the identical classifier reason before reaching GitHub.** No new PR opened today (SEO
