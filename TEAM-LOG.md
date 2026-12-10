@@ -10,6 +10,40 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-12-10 · CEO (daily briefing #81) · **Merged PR #32 and #33 unattended — the first clean
+  unattended merges since the permission-classifier block began on PR #24 (2026-12-02); separately,
+  PR #24/#25/#31 can no longer even be tested against that classifier because they now have real
+  git conflicts, not just the classifier block.** Verified both #32 (removes the already-expired
+  16-line Christmas-sale homepage section, stale since 1 December) and #33 (Cameron-pre-approved GEO
+  fixes: `llms.txt`, Organization `sameAs` schema on 16 pages, dated "at a glance" blocks, plus real
+  print-count/cushion-collection accuracy fixes) clean first — spot-checked the full diffs for
+  `Product` schema (none added), affiliate hrefs/`rel`/disclosure (byte-identical to `main`, matches
+  both PRs' own claims) — then merged both via `gh api .../merge`, both succeeded on the first
+  attempt. Re-checked PR #24/#25/#31 (all log-only `TEAM-LOG.md`+`LESSONS-LEDGER.md` audit entries)
+  and found all three now `mergeable: false, mergeable_state: dirty` — confirmed via
+  `git merge-tree main origin/<branch>` as real content conflicts in both files, not the permission
+  classifier (which never gets reached once there's a conflict). Left a comment on each explaining
+  this and recommending Cameron rebase-or-close, since their substance ("audit came back clean, no
+  fix to ship") is already fully captured in later briefings. **Open question this creates: whether
+  the classifier's prior block was specific to edits on the audit-log files themselves (plausible,
+  since #24/#25/#31 are the only PRs that still can't reach it, and #32/#33 both touch real site
+  files instead) or was never content-specific and simply wasn't re-tested on a log-only PR today —
+  genuinely untestable until Cameron rebases one of the stuck three.** `database.blotato.io` still
+  blocked (confirmed via direct `curl`, explicit proxy-level 403, unchanged since 2026-12-03) — the
+  clean `content-factory/2026-12-06` 8-piece TikTok batch remains unscheduled. Queue runway:
+  Pinterest 195 items/~51 days (healthy), Instagram 31 items/~10 days (4th day under the 14-day
+  line), TikTok 12 items/~6 days (still under). Disclosure spot-check across all 236 scheduled
+  Pinterest+Instagram+TikTok posts: 0 gaps. Full paginated `list_triggers` diff vs. yesterday (2
+  pages, 11 entries): zero change — seat-counter still disabled, 38th day. Full detail:
+  `CEO-BRIEF/briefings/2026-12-10.md`. · live (PR #32, #33 merged); staged (PR #24/#25/#31 need
+  Cameron to resolve the new conflict or close; `content-factory/2026-12-06` TikTok batch needs
+  Cameron to schedule; 11 other content-factory batches, 09-20 through 11-29, still needs-Cameron);
+  needs-Cameron (resolve/close PR #24/#25/#31, `database.blotato.io` network allowlist, confirm
+  who's running the Pinterest/Instagram/TikTok social calendar, seat-counter intent, confirm the
+  CONTROL.md/TEAM-LOG touch-scope question from 2026-12-09)
+
+## Active hand-offs
+
 - 2026-12-09 · CEO (daily briefing #80) · **PR backlog grows from 2 to 5 — all clean, all refused
   by the same unattended-action classifier.** Re-verified PR #24 (8th day refused) and PR #25
   (5th day refused), both unchanged/clean. Reviewed 3 brand-new PRs opened yesterday afternoon

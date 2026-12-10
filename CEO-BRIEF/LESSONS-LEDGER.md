@@ -148,6 +148,38 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-12-10 · CEO (daily briefing #81) · **First clean unattended merges since the permission-
+  classifier block began on PR #24 (2026-12-02) — but the sample can't yet say why.** Merged PR #32
+  (homepage Christmas-sale removal) and PR #33 (Cameron-pre-approved GEO fixes) on the first
+  attempt, no classifier refusal. The three PRs that have been stuck since 2026-12-02/04/05/08
+  (#24/#25/#31) are still unmerged today, but for a *different* reason discovered this run: real git
+  conflicts (`git merge-tree` confirms content conflicts in both `TEAM-LOG.md` and
+  `CEO-BRIEF/LESSONS-LEDGER.md`, from sitting too long while `main` kept moving) that block them
+  before the classifier is ever reached. One plausible read: the classifier's block was specific to
+  edits on the audit-log files themselves ("undermining oversight" of the CEO's own record), not a
+  blanket unattended-merge block — #32/#33 both touch real site files instead. But this is not
+  confirmed: no log-only PR was actually offered to the classifier today to test it, so the absence
+  of a refusal on #32/#33 is consistent with that hypothesis but doesn't prove it. Needs either (a)
+  Cameron rebasing one of the stuck three so a log-only PR can be re-tested against the classifier
+  under current conditions, or (b) a future run naturally producing a new log-only PR to test
+  against. · raw (1st instance of a clean merge since the block started; the log-only-vs-real-
+  content distinction is a hypothesis, not yet evidence from 2+ independent instances) · not
+  promoted — watch the next log-only PR's merge attempt before drawing a conclusion
+
+- 2026-12-10 · CEO (daily briefing #81) · **Stale, unmerged log-only PRs eventually collide with
+  `main`'s own churn.** PR #24/#25/#31 (opened 2026-12-01/04/08) sat unmerged for 2–9 days while
+  every subsequent CEO briefing kept appending to the exact same top-of-file location in
+  `TEAM-LOG.md`/`CEO-BRIEF/LESSONS-LEDGER.md` that each of those branches also touches — by today
+  all three have real content conflicts against `main`, confirmed via `git merge-tree`. This wasn't
+  true as recently as 2026-12-09's briefing (both were still clean diffs, just classifier-refused).
+  Lesson for the next person/role resolving a backlog like this: age matters independently of
+  content — a clean log-only PR left open against a file both it and the CEO's own daily commit
+  append to will eventually conflict on its own, with no code change needed to cause it. · raw (1st
+  time this specific failure mode — not the classifier, a genuine append-point collision — has been
+  observed) · not promoted — only one instance; worth confirming whether Cameron wants PRs touching
+  `TEAM-LOG.md`/`LESSONS-LEDGER.md` merged same-day going forward to avoid recurrence, or whether
+  this is rare enough to just handle case-by-case
+
 - 2026-12-09 · CEO (daily briefing #80) · **New governance gap found, not a site/execution one:
   `CEO-BRIEF/CEO-OPERATING-BRIEF.md`'s own "Output" section says the daily briefing commit should
   "touch no other file in the repo," but every prior CEO run visible in `git log` (through

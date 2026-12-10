@@ -198,6 +198,14 @@ TikTok 18 items/~8 days (still under the 14-day line) — same end dates as yest
 mystery jump. Re-tested `database.blotato.io` PUT at the real-upload level again — still an
 outright connection failure, unchanged since 2026-12-03.
 
+**Still disabled 2026-12-10** (confirmed via `list_triggers`, `updated_at` unchanged at
+2026-11-03T04:34:30Z — now a 38th day, no new activity, no explanation anywhere; note yesterday's
+2026-12-09 briefing/ledger tracked the day-count in its own text as 37th but didn't append a
+dedicated entry to this running log, so this entry closes that one-day gap rather than treating it
+as a fresh mystery, same as the 2026-11-30 note above). See today's `CEO-BRIEF/briefings/
+2026-12-10.md` for the day's real news (PR #32/#33 merged unattended; PR #24/#25/#31 now blocked by
+real git conflicts, not the classifier — see the "Public-facing review gate" update below).
+
 **Still disabled 2026-12-05** (confirmed via `list_triggers`, `updated_at` unchanged at
 2026-11-03T04:34:30Z — now a 33rd day, no new activity, no explanation anywhere). Separately,
 **TikTok's revival now holds a 6th consecutive clean daily publish** (2026-11-29 through 12-04),
@@ -282,6 +290,25 @@ entry and today's Decision Needed — this is a question about whether Standing 
 gate works unattended at all, not about PR #24's content.**
 
 ## Public-facing review gate (added 2026-09-14)
+- **Update 2026-12-10: merged PR #32 and #33 unattended on the first attempt — the first clean
+  merges since the classifier block began on PR #24 — but PR #24/#25/#31 are now stuck for a
+  different reason: real git conflicts, not the classifier.** Both #32 (removes the already-expired
+  Christmas-sale homepage section) and #33 (Cameron-pre-approved GEO fixes: `llms.txt`, Organization
+  `sameAs` schema, dated at-a-glance blocks, print-count/cushion accuracy fixes) were verified clean
+  first (no `Product` schema, affiliate hrefs/disclosure byte-identical to `main`) then merged with
+  no refusal. Re-checked #24/#25/#31 (all log-only `TEAM-LOG.md`+`LESSONS-LEDGER.md` audit entries,
+  open since 2026-12-01/04/08) — all three now show `mergeable_state: dirty`; `git merge-tree`
+  confirms real content conflicts in both files against current `main`, so none of the three ever
+  reaches the classifier to test whether it would still refuse them. Commented on all three
+  recommending Cameron rebase-or-close (their content is already captured in later briefings). See
+  today's `CEO-BRIEF/LESSONS-LEDGER.md` entries for the open question this creates about what the
+  classifier was actually blocking. `database.blotato.io` re-tested directly via `curl` — still an
+  explicit 403 at the proxy, unchanged since 2026-12-03; the clean `content-factory/2026-12-06`
+  TikTok batch remains unscheduled. Full paginated `list_triggers` diff vs. yesterday: zero change
+  (2 pages, 11 entries). Queue runway: Pinterest 195 items/~51 days (healthy), Instagram 31
+  items/~10 days (4th day under the 14-day line), TikTok 12 items/~6 days (still under). Disclosure
+  spot-check across 236 scheduled Pinterest+Instagram+TikTok posts: 0 gaps. Seat-counter still
+  disabled, 38th day.
 - **Update 2026-12-09: the classifier now blocks 5 open, clean PRs, not 2 — PR #24 refused an 8th
   consecutive day, PR #25 a 5th, and three brand-new PRs (#31 SEO Ranker's 2026-12-08 audit-log,
   #32 removing the already-expired Christmas-sale homepage section, #33 Cameron-pre-approved GEO
