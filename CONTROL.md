@@ -188,6 +188,19 @@ runway (through 2026-12-25), still well clear of the urgent line. Re-tested `dat
 at the real-upload level again — still 403, unchanged. No trigger-set change vs. yesterday's
 readout (full paginated diff, clean).
 
+**Still disabled 2026-12-11** (confirmed via `list_triggers`, `updated_at` unchanged at
+2026-11-03T04:34:30Z — now a 39th day, no new activity, no explanation anywhere). Quiet in-cadence
+day otherwise: zero trigger-set change vs. yesterday (full paginated diff, 2 pages/11 entries,
+clean), 49 remote branches with no new unexplained ones, PR #24/#25/#31 re-checked — still
+`mergeable_state: dirty` (real git conflicts, unchanged, still need Cameron to rebase-or-close).
+Queue runway drew down/worsened on all three channels — Pinterest 189 items/~50 days (healthy),
+Instagram 28 items/~9 days (5th consecutive day under the 14-day line), TikTok 10 items/~5 days
+(still under, worse than yesterday's 12/~6). Full disclosure spot-check, not a sample — all 38
+fetched Instagram+TikTok posts: 0 gaps. Re-tested `database.blotato.io` PUT at the real-upload
+level again — still an explicit proxy-level 403 tunnel rejection, unchanged since 2026-12-03; the
+clean `content-factory/2026-12-06` TikTok batch remains unschedulable. See today's
+`CEO-BRIEF/briefings/2026-12-11.md` for full detail.
+
 **Still disabled 2026-12-08** (confirmed via `list_triggers`, `updated_at` unchanged at
 2026-11-03T04:34:30Z — now a 36th day, no new activity, no explanation anywhere). A quiet,
 in-cadence day otherwise: zero trigger-set change vs. yesterday (full paginated diff, 2 pages/11
@@ -290,6 +303,16 @@ entry and today's Decision Needed — this is a question about whether Standing 
 gate works unattended at all, not about PR #24's content.**
 
 ## Public-facing review gate (added 2026-09-14)
+- **Update 2026-12-11: quiet in-cadence day — no new PR, no new commits beyond yesterday's merges;
+  PR #24/#25/#31 re-checked, still `mergeable_state: dirty` (real git conflicts), unchanged.** No
+  action needed/possible on the review gate itself today (nothing reached a clean, conflict-free
+  state). Re-tested `database.blotato.io` at the real-upload level via direct `curl PUT` — still an
+  explicit proxy-level 403, unchanged since 2026-12-03; the clean `content-factory/2026-12-06`
+  TikTok batch remains unscheduled. Queue runway: Pinterest 189/~50 days (healthy), Instagram
+  28/~9 days (5th day under the 14-day line), TikTok 10/~5 days (worse than yesterday, still
+  under). Full disclosure spot-check (all 38 fetched Instagram+TikTok posts, not a sample): 0 gaps.
+  Full paginated `list_triggers` diff vs. yesterday: zero change (11 entries). Seat-counter still
+  disabled, 39th day. See today's `CEO-BRIEF/briefings/2026-12-11.md`.
 - **Update 2026-12-10: merged PR #32 and #33 unattended on the first attempt — the first clean
   merges since the classifier block began on PR #24 — but PR #24/#25/#31 are now stuck for a
   different reason: real git conflicts, not the classifier.** Both #32 (removes the already-expired

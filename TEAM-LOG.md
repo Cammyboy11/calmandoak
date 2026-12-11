@@ -10,6 +10,30 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-12-11 · CEO (daily briefing #82) · **Quiet in-cadence day — nothing new broke, nothing new
+  shipped.** PR #24/#25/#31 re-checked via `gh api`: all three still `mergeable_state: dirty` (real
+  git conflicts against current `main`), unchanged from yesterday — already commented
+  rebase-or-close, nothing new to do. No new PR today (SEO Ranker due 08:09 UTC, after this
+  briefing; Content Factory not due until 2026-12-13). Re-tested `database.blotato.io` at the
+  real-upload level via direct `curl PUT` — still an explicit proxy-level 403 tunnel rejection,
+  unchanged since 2026-12-03 — the clean `content-factory/2026-12-06` 8-piece TikTok batch remains
+  unschedulable from this session. Queue runway (via `blotato_list_posts`): Pinterest 189
+  items/~50 days (2026-12-11→2027-01-30, healthy, normal drawdown from yesterday's 195/~51);
+  Instagram 28 items/~9 days (through 2026-12-20, 5th consecutive day under the 14-day urgent
+  line); TikTok 10 items/~5 days (through 2026-12-16, worse than yesterday's 12/~6, still under).
+  **Full disclosure spot-check this run — every fetched post, not a sample (28 Instagram + 10
+  TikTok = 38 posts):** every Amazon-product post carries `#ad` + the full FTC disclosure sentence;
+  every own-design-only post correctly carries none — 0 gaps. Full paginated `list_triggers` pass
+  (2 pages, 11 entries): zero change vs. yesterday's readout — same triggers enabled/disabled, same
+  `updated_at` timestamps throughout. Seat-counter still disabled, now 39th consecutive day, zero
+  explanation anywhere. 49 remote branches, no new unexplained ones. No new `LESSONS-LEDGER.md`
+  entry — nothing crossed a new evidentiary threshold today; monthly learning-loop consolidation
+  not due (13 days since the 2026-11-28 third pass, threshold is ~30). Full detail:
+  `CEO-BRIEF/briefings/2026-12-11.md`. · staged (PR #24/#25/#31 need Cameron to rebase-or-close;
+  `content-factory/2026-12-06` TikTok batch + 11 older batches need-Cameron schedule); needs-Cameron
+  (resolve/close PR #24/#25/#31, `database.blotato.io` network allowlist, confirm who's running the
+  Pinterest/Instagram/TikTok social calendar, seat-counter intent)
+
 - 2026-12-10 · CEO (daily briefing #81) · **Merged PR #32 and #33 unattended — the first clean
   unattended merges since the permission-classifier block began on PR #24 (2026-12-02); separately,
   PR #24/#25/#31 can no longer even be tested against that classifier because they now have real
