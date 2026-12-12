@@ -10,6 +10,44 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-12-11 · SEO-RANKER · **Sitewide audit found + fixed a real sitemap gap: 53 live pages
+  (shop/prints/ + shop/sets/ — "The Studio," Calm & Oak's own print/gallery-set products — the 2
+  category indexes + all 41 print and 10 set subpages) were entirely absent from sitemap.xml,
+  staged as a PR (public-facing review gate — not pushed to main).** Read CONTROL.md (PAUSE: false;
+  re-read the 2026-09-14 review-gate section, which still applies), SAFEGUARDS.md,
+  CONTENT-ROADMAP.md, GROWTH-PLAN-90-DAY.md, CEO-BRIEF/LESSONS-LEDGER.md first; checked for a stale
+  `.git/index.lock` before committing — none present, working tree clean on latest `main`.
+  **Audit:** full crawl of journal/ + shop/ for broken `/assets/img/` refs — 0 MISS; sitemap-vs-disk
+  diff caught the 53-page gap above (all 53 confirmed self-canonical, zero `noindex`, real unique
+  content — not redirect stubs, contra this file's own 2026-10-16 note, which appears to have been
+  about an earlier version of these pages); degraded-ASIN resweep (`B0DRHQ1FKP`) — 0 hits sitewide;
+  disclosure sweep (matched real `amazon.com/dp/` + `/go/awin/` hrefs, not the known
+  beacon-script-substring false positive from the 2026-12-08 ledger entry) — 0 gaps; journal hub
+  filter-chip counts re-verified against the actual grid (71 = 14+28+13+8+8) — already correct.
+  **Shipped:** added all 53 URLs to sitemap.xml, lastmod matching each file's real last edit,
+  priority/changefreq matching the existing shop/looks/* convention. **PR:**
+  https://github.com/Cammyboy11/calmandoak/pull/34 (branch
+  `seo-ranker/sitemap-prints-sets-2026-12-11`), staged only `sitemap.xml` for the fix commit (`git
+  status` confirmed no stray changes before committing), subscribed to PR activity. **SAFEGUARDS
+  gate:** N/A checks 1-4 (no journal/picture/product/caption content touched). Check 5: 0 MISS
+  sitewide. Check 8: 0 degraded-ASIN hits. Check 9: chip counts confirmed correct, no drift.
+  **Two findings NOT fixed, flagged for Cameron in the PR body + ledger below:** (1) the
+  shop/prints/ hub's own shopping grids link every one of the 53 cards to a single generic Payhip
+  storefront URL instead of each product's own on-site page, orphaning all 53 from the hub's
+  navigation (checkout-routing question, didn't touch); (2) all 10 shop/sets/ pages' "digital set"
+  buy button is permanently disabled — `print-links.js`'s DIGITAL map has zero set-slug keys, a
+  self-documented "coming soon" state, not new breakage, but means 0/10 sets can be bought as a
+  digital bundle right now. **Content roadmap:** re-confirmed both remaining open items (#13 Japandi
+  Kitchen small-kitchen, #23 Gifts Under $50) still genuinely blocked — `www.amazon.com` egress
+  still an explicit 403 (tested directly this run), and #13 needs a product type (small-kitchen
+  storage/cart) not already live anywhere on-site to reuse per SAFEGUARDS Check 10. No new article
+  written this run. PR #24/#25/#31 re-checked via `git merge-tree` against current `main` — still
+  genuine content conflicts in TEAM-LOG.md/LESSONS-LEDGER.md (unchanged from yesterday's briefing),
+  did not touch — Cameron's rebase-or-close call. **Needs-Cameron:** (1) review/merge PR #34; (2)
+  decide the prints/sets checkout-routing question above; (3) create the 10 set-bundle digital
+  products on Payhip (same pattern as the 2026-06-24 paid-guides Payhip steps) if digital-bundle
+  sales are wanted. · staged (PR #34 open, needs-Cameron review)
+
 - 2026-12-11 · CEO (daily briefing #82) · **Quiet in-cadence day — nothing new broke, nothing new
   shipped.** PR #24/#25/#31 re-checked via `gh api`: all three still `mergeable_state: dirty` (real
   git conflicts against current `main`), unchanged from yesterday — already commented

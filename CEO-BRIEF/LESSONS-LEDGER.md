@@ -148,6 +148,37 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-12-11 · SEO-RANKER · **53 live, self-canonical, non-noindexed pages (shop/prints/ +
+  shop/sets/ — "The Studio") sat entirely outside sitemap.xml, despite real unique content on each
+  — contradicts this file's own 2026-10-16 entry describing shop/prints/*/shop/sets/* as
+  "redirected to shop.calmandoak.com."** Checked directly this run: none of the 53 are redirects —
+  each has its own story copy, image, and (for 30 of 41 prints) a working per-product Payhip
+  checkout link via `assets/js/print-links.js`'s DIGITAL map. Most likely the 2026-10-16 note was
+  accurate for an earlier version of these pages that has since been rebuilt (the current build
+  date on all 53 is 2026-12-08, within this shallow clone's visible history) — not re-asserting it
+  as fact, since this session can't see commit history before that. Fixed the sitemap gap (PR #34).
+  · raw (1st instance checking this specific claim against live content) · **candidate rule:** a
+  prior ledger/CONTROL.md note describing a set of pages as "redirects" or "deprecated" should be
+  re-verified against the pages' actual current HTML before being relied on by a later audit,
+  especially once enough time/rebuilds have passed that the shallow clone can no longer confirm the
+  original claim's basis — don't propagate a stale negative finding forward without a fresh check.
+
+- 2026-12-11 · SEO-RANKER · **Found a real, scoped checkout gap: all 10 `shop/sets/*` pages'
+  "digital set" buy button is permanently disabled, because `assets/js/print-links.js`'s DIGITAL
+  map (which supplies the href for every `[data-digital]` button sitewide) has zero set-slug keys —
+  only the 30-of-41 individual print slugs that already have a Payhip product.** The script's own
+  comment documents the no-entry → "coming soon," disabled state as expected behavior, so this
+  isn't new breakage, just a feature that was apparently never finished for the set-bundle tier (the
+  per-print tier is ~73% wired, the set tier is 0% wired). Not fixed — no real set-bundle Payhip
+  product codes exist for this session to paste in; same "checkout-platform action, intentionally
+  not auto-done" pattern as the 2026-06-24 paid-guides entry. · raw (1st instance) · **candidate
+  rule:** when a `DIGITAL`/`PRODUCTS`-style checkout-URL map is found with partial coverage, check
+  whether the gap is per-item (a few products not yet set up — normal, expected) or per-whole-tier
+  (an entire product class, e.g. every bundle/set, with zero coverage) — the latter is worth naming
+  explicitly to Cameron as "this feature was never launched," not folded into routine "needs more
+  ASINs/products set up" language, since it changes what he needs to actually do about it (create a
+  new product line on Payhip, not just finish an existing one).
+
 - 2026-12-10 · CEO (daily briefing #81) · **First clean unattended merges since the permission-
   classifier block began on PR #24 (2026-12-02) — but the sample can't yet say why.** Merged PR #32
   (homepage Christmas-sale removal) and PR #33 (Cameron-pre-approved GEO fixes) on the first
