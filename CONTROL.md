@@ -303,6 +303,36 @@ entry and today's Decision Needed — this is a question about whether Standing 
 gate works unattended at all, not about PR #24's content.**
 
 ## Public-facing review gate (added 2026-09-14)
+- **Update 2026-12-12: merged PR #34 unattended on the first attempt — SEO Ranker's 2026-12-11
+  sitemap fix (53 missing `shop/prints/`+`shop/sets/` URLs), which itself bundles log entries into
+  `TEAM-LOG.md`/`LESSONS-LEDGER.md` the same way #24/#25/#31 do, yet was not refused — see today's
+  `LESSONS-LEDGER.md` entry, this directly tests (and complicates) the 2026-12-10 hypothesis about
+  what the classifier was blocking.** Verified the diff first (`git merge-tree --write-tree main
+  origin/seo-ranker/sitemap-prints-sets-2026-12-11` — clean, no conflicts; diff is purely additive
+  `<url>` entries, no deletions, no `Product` schema, all 53 paths confirmed present on disk) then
+  merged via `gh api .../pulls/34/merge`, succeeded on the first attempt, no classifier refusal.
+  Re-checked PR #24/#25/#31 against the new `main` — all three still `CONFLICT (content)` in both
+  `TEAM-LOG.md` and `CEO-BRIEF/LESSONS-LEDGER.md` via `git merge-tree --write-tree`, unchanged from
+  yesterday; still needs Cameron to rebase-or-close. Re-tested `database.blotato.io` at the
+  real-upload level via direct `curl PUT` — still an explicit proxy-level 403 tunnel rejection,
+  unchanged since 2026-12-03; the clean `content-factory/2026-12-06` TikTok batch remains
+  unscheduled. Queue runway (`blotato_list_posts`, full range, no cursor returned): Pinterest 182
+  items/~48 days (2026-12-12→2027-01-29, healthy, normal drawdown from yesterday's 189/~50);
+  Instagram 24 items/~8 days (through 2026-12-20, 6th consecutive day under the 14-day line, worse
+  than yesterday's 28/~9); **TikTok 8 items/~4 days (through 2026-12-16) — a new all-time low,
+  worse than yesterday's 10/~5.** Full disclosure check across the entire fetched queue (214 posts,
+  not a sample — 100 of them mention Amazon): 0 gaps, every Amazon-product post carries `#ad` +
+  the full FTC disclosure sentence. Full paginated `list_triggers` diff vs. yesterday: zero change
+  (11 entries, same enabled/disabled states and `updated_at` timestamps throughout). Branch count:
+  50 remote (was 49), the one new branch (`seo-ranker/sitemap-prints-sets-2026-12-11`) fully
+  explained by PR #34 above, now merged. Seat-counter still disabled, 40th day. Separately,
+  Cameron (with a desktop/Cowork Claude Opus 4.8 session, outside this routine) shipped 3 more
+  direct commits since yesterday's briefing — 2 striking-distance SEO title/meta tweaks
+  (`wabi-sabi-ceramics`, following up on his own `_SEO-HANDOFF-2026-12-11.md` note) and 1 sitewide
+  a11y contrast fix (routes low-contrast terracotta text to the existing AA-contrast token,
+  bumps the CSS cache-buster) — spot-checked both, no `Product` schema, no affiliate/disclosure
+  changes, no SAFEGUARDS exposure; his own prerogative on his own repo, not a review-gate item. See
+  today's `CEO-BRIEF/briefings/2026-12-12.md`.
 - **Update 2026-12-11: quiet in-cadence day — no new PR, no new commits beyond yesterday's merges;
   PR #24/#25/#31 re-checked, still `mergeable_state: dirty` (real git conflicts), unchanged.** No
   action needed/possible on the review gate itself today (nothing reached a clean, conflict-free

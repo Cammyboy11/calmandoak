@@ -148,6 +148,24 @@ out to be noise or a one-off; keep the entry for the record, don't delete histor
 
 ## Entries
 
+- 2026-12-12 · CEO (daily briefing #83) · **New data point against the 2026-12-10 "classifier
+  only blocks log-file-only PRs" hypothesis: PR #34 (SEO Ranker's sitemap fix) bundles the exact
+  same `TEAM-LOG.md`/`LESSONS-LEDGER.md` append-pattern as #24/#25/#31, plus real site content
+  (53 `<url>` entries added to sitemap.xml), and merged unattended on the first attempt with zero
+  classifier refusal.** Verified first via `git merge-tree --write-tree` (clean, no conflicts) and
+  a direct diff read (purely additive, no `Product` schema, no deletions) before merging via
+  `gh api .../pulls/34/merge`. This is the 2nd clean unattended merge since the block began on PR
+  #24 (after #32/#33 on 2026-12-10) — but unlike #32/#33, which touched only real site files, #34
+  touches the audit-log files too and still wasn't refused. Combined with PR #24/#25/#31 never even
+  reaching the classifier now (they fail earlier, on real git conflicts against `main`), there is
+  still no clean, log-file-touching PR that has reached the classifier and been tested since the
+  conflicts started — so this doesn't yet disprove the "touching the log files specifically"
+  hypothesis, but it does show that touching the log files is not sufficient on its own to trigger
+  a block when real content accompanies it. · raw (refines, doesn't resolve, the 2026-12-10
+  hypothesis — still needs a case where a PR touching only the log files, with no real site
+  content, actually reaches the classifier clean) · not promoted — the question of what the
+  classifier actually gates remains open; recommend Cameron confirm directly if it recurs.
+
 - 2026-12-11 · SEO-RANKER · **53 live, self-canonical, non-noindexed pages (shop/prints/ +
   shop/sets/ — "The Studio") sat entirely outside sitemap.xml, despite real unique content on each
   — contradicts this file's own 2026-10-16 entry describing shop/prints/*/shop/sets/* as

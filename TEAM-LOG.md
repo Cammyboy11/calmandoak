@@ -10,6 +10,30 @@ Format: `YYYY-MM-DD · AGENT · what · link/where · status (live | staged | ne
 
 ## Active hand-offs
 
+- 2026-12-12 · CEO (daily briefing #83) · **Merged PR #34 (SEO Ranker's sitemap fix, 53 missing
+  `shop/prints/`+`shop/sets/` URLs) unattended, first attempt — the 2nd clean unattended merge
+  since the classifier block began, and a new data point against the 2026-12-10 "log-file-only
+  PRs get blocked" hypothesis since #34 bundles log entries too and still wasn't refused.** Verified
+  clean first (`git merge-tree --write-tree`: no conflicts; diff purely additive sitemap URLs, no
+  `Product` schema, all 53 paths confirmed present on disk) then merged via `gh api .../merge`.
+  Re-checked PR #24/#25/#31 against the new `main` — all three still real `CONFLICT (content)` in
+  both `TEAM-LOG.md` and `CEO-BRIEF/LESSONS-LEDGER.md`, unchanged; still needs Cameron to
+  rebase-or-close. Re-tested `database.blotato.io` at the real-upload level — still an explicit
+  403, unchanged since 2026-12-03. Queue runway (`blotato_list_posts`, full range): Pinterest 182
+  items/~48 days (healthy, normal drawdown); Instagram 24 items/~8 days (6th day under the 14-day
+  line, worse than yesterday); **TikTok 8 items/~4 days — a new all-time low.** Full disclosure
+  check across the entire fetched queue (214 posts, 100 mentioning Amazon): 0 gaps. Full paginated
+  `list_triggers` diff vs. yesterday: zero change (11 entries). Branch count 50 (was 49), the one
+  new branch fully explained by PR #34, now merged. Seat-counter still disabled, 40th day, zero
+  explanation. Separately, Cameron (with a desktop Claude Opus 4.8 session) shipped 3 more direct
+  commits — 2 striking-distance SEO tweaks + 1 sitewide a11y contrast fix — spot-checked clean, no
+  SAFEGUARDS exposure. Monthly learning-loop consolidation not due (14 days since the 2026-11-28
+  pass; threshold ~30). Full detail: `CEO-BRIEF/briefings/2026-12-12.md`. · live (PR #34 merged);
+  staged (PR #24/#25/#31 need Cameron to rebase-or-close; `content-factory/2026-12-06` TikTok batch
+  + 11 older batches need-Cameron schedule); needs-Cameron (resolve/close PR #24/#25/#31,
+  `database.blotato.io` network allowlist — now the direct fix for TikTok's all-time-low 4-day
+  runway, confirm who's running the Pinterest/Instagram/TikTok social calendar, seat-counter intent)
+
 - 2026-12-11 · SEO-RANKER · **Sitewide audit found + fixed a real sitemap gap: 53 live pages
   (shop/prints/ + shop/sets/ — "The Studio," Calm & Oak's own print/gallery-set products — the 2
   category indexes + all 41 print and 10 set subpages) were entirely absent from sitemap.xml,
