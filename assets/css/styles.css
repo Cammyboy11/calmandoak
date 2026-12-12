@@ -1009,6 +1009,17 @@ article.prose a:hover { color: var(--terracotta); }
 .section-head .eyebrow { color: var(--terracotta-text); }
 .hero h1 .ital, h1 .ital, .ital { color: var(--terracotta-deep); }
 
+/* Small functional terracotta text -> AA-contrast token (6:1 on offwhite).
+   Fixes the low-contrast findings on class-based usages across the site.
+   (Inline color:var(--terracotta) heading accents remain for the content
+   agents to migrate to class="ital".) */
+.product-cta,
+.product-price .tier,
+.product-why::before,
+.editorial-aside .aside-label,
+.section-product-cta,
+.prose.section a { color: var(--terracotta-text); }
+
 /* Visible keyboard focus on every interactive element */
 a:focus-visible,
 button:focus-visible,
